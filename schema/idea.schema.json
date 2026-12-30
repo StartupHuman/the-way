@@ -1,0 +1,758 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/StartupHuman/all-the-ways/schema/idea.schema.json",
+  "title": "All the Ways: one idea",
+  "description": "One big idea, scaffolded in nine layers. Every person, book, business and link must be real and verified; otherwise the layer stays \"not yet added\".",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "name",
+    "summary",
+    "layers"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "description": "Stable slug; also the file name in ideas/."
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "summary": {
+      "type": "string",
+      "description": "The idea in one or two plain sentences."
+    },
+    "spine": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Where the idea sits in the starting spine.",
+      "properties": {
+        "adler_ideas": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Names from Adler's 102 Great Ideas that this idea draws on."
+        },
+        "traditions": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Cultures or traditions the idea appears in."
+        },
+        "seed": {
+          "type": "boolean"
+        }
+      }
+    },
+    "layers": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "origin",
+        "modern_content",
+        "adult_book",
+        "kids_framing",
+        "gear",
+        "network",
+        "businesses",
+        "rabbit_holes",
+        "travelled"
+      ],
+      "properties": {
+        "origin": {
+          "type": "object",
+          "additionalProperties": false,
+          "title": "1. Origin",
+          "description": "The thinker(s) and the idea, with the primary source. If nothing in this layer has been verified yet, set status to \"not yet added\" and leave the content fields empty.",
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "added",
+                "partial",
+                "not yet added"
+              ],
+              "description": "added = layer complete; partial = some verified content; not yet added = nothing verified yet."
+            },
+            "thinkers": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "dates": {
+                    "type": "string"
+                  },
+                  "tradition": {
+                    "type": "string"
+                  },
+                  "source": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "label",
+                      "url"
+                    ],
+                    "properties": {
+                      "label": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "url": {
+                        "type": "string",
+                        "format": "uri",
+                        "pattern": "^https?://"
+                      },
+                      "checked": {
+                        "type": "string",
+                        "description": "Date (YYYY-MM-DD) the link was last confirmed to resolve."
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "primary_sources": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "work"
+                ],
+                "properties": {
+                  "work": {
+                    "type": "string"
+                  },
+                  "section": {
+                    "type": "string"
+                  },
+                  "text": {
+                    "type": "string",
+                    "description": "A quotation or a paraphrase."
+                  },
+                  "text_type": {
+                    "enum": [
+                      "direct quote",
+                      "paraphrase"
+                    ]
+                  },
+                  "translator": {
+                    "type": "string"
+                  },
+                  "link": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "label",
+                      "url"
+                    ],
+                    "properties": {
+                      "label": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "url": {
+                        "type": "string",
+                        "format": "uri",
+                        "pattern": "^https?://"
+                      },
+                      "checked": {
+                        "type": "string",
+                        "description": "Date (YYYY-MM-DD) the link was last confirmed to resolve."
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "explanation": {
+              "type": "string"
+            }
+          }
+        },
+        "modern_content": {
+          "type": "object",
+          "additionalProperties": false,
+          "title": "2. Modern content form",
+          "description": "Real, current content that carries the idea today (videos, articles, podcasts, courses). If nothing in this layer has been verified yet, set status to \"not yet added\" and leave the content fields empty.",
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "added",
+                "partial",
+                "not yet added"
+              ],
+              "description": "added = layer complete; partial = some verified content; not yet added = nothing verified yet."
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "title",
+                  "creator",
+                  "url"
+                ],
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "creator": {
+                    "type": "string"
+                  },
+                  "format": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "creator_channel": {
+                    "type": "string",
+                    "format": "uri"
+                  },
+                  "note": {
+                    "type": "string"
+                  },
+                  "checked": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "adult_book": {
+          "type": "object",
+          "additionalProperties": false,
+          "title": "3. Adult book",
+          "description": "A book for adults, with Australian retailer links. If nothing in this layer has been verified yet, set status to \"not yet added\" and leave the content fields empty.",
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "added",
+                "partial",
+                "not yet added"
+              ],
+              "description": "added = layer complete; partial = some verified content; not yet added = nothing verified yet."
+            },
+            "books": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "title",
+                  "author"
+                ],
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "author": {
+                    "type": "string"
+                  },
+                  "translator": {
+                    "type": "string"
+                  },
+                  "publisher": {
+                    "type": "string"
+                  },
+                  "isbn13": {
+                    "type": "string",
+                    "pattern": "^97[89][0-9]{10}$"
+                  },
+                  "note": {
+                    "type": "string"
+                  },
+                  "retailers": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "description": "Australian retailer links. Use null for any retailer whose product page has not been confirmed.",
+                    "properties": {
+                      "booktopia": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "format": "uri"
+                      },
+                      "qbd": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "format": "uri"
+                      },
+                      "amazon_au": {
+                        "type": [
+                          "string",
+                          "null"
+                        ],
+                        "format": "uri"
+                      }
+                    }
+                  },
+                  "retailers_note": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "kids_framing": {
+          "type": "object",
+          "additionalProperties": false,
+          "title": "4. Kids framing",
+          "description": "The idea in a child's own life, for ages 5-8 and 9-12, plus a talk-about-it question. If nothing in this layer has been verified yet, set status to \"not yet added\" and leave the content fields empty.",
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "added",
+                "partial",
+                "not yet added"
+              ],
+              "description": "added = layer complete; partial = some verified content; not yet added = nothing verified yet."
+            },
+            "ages_5_8": {
+              "type": "string"
+            },
+            "ages_9_12": {
+              "type": "string"
+            },
+            "talk_about_it": {
+              "type": "string"
+            }
+          }
+        },
+        "gear": {
+          "type": "object",
+          "additionalProperties": false,
+          "title": "5. Physical objects",
+          "description": "Things kids can hold or use, as a starter / builder / advanced ladder with Australian sources. If nothing in this layer has been verified yet, set status to \"not yet added\" and leave the content fields empty.",
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "added",
+                "partial",
+                "not yet added"
+              ],
+              "description": "added = layer complete; partial = some verified content; not yet added = nothing verified yet."
+            },
+            "starter": {
+              "$ref": "#/$defs/gearItems"
+            },
+            "builder": {
+              "$ref": "#/$defs/gearItems"
+            },
+            "advanced": {
+              "$ref": "#/$defs/gearItems"
+            }
+          }
+        },
+        "network": {
+          "type": "object",
+          "additionalProperties": false,
+          "title": "6. Network",
+          "description": "Real people who work with this idea now, with public channels only (no private contact details). If nothing in this layer has been verified yet, set status to \"not yet added\" and leave the content fields empty.",
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "added",
+                "partial",
+                "not yet added"
+              ],
+              "description": "added = layer complete; partial = some verified content; not yet added = nothing verified yet."
+            },
+            "people": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "does": {
+                    "type": "string"
+                  },
+                  "public_channels": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "label",
+                        "url"
+                      ],
+                      "properties": {
+                        "label": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri",
+                          "pattern": "^https?://"
+                        },
+                        "checked": {
+                          "type": "string",
+                          "description": "Date (YYYY-MM-DD) the link was last confirmed to resolve."
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "businesses": {
+          "type": "object",
+          "additionalProperties": false,
+          "title": "7. Businesses and organisations",
+          "description": "Places where the idea lives, Australian preferred, reachable through official public channels. If nothing in this layer has been verified yet, set status to \"not yet added\" and leave the content fields empty.",
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "added",
+                "partial",
+                "not yet added"
+              ],
+              "description": "added = layer complete; partial = some verified content; not yet added = nothing verified yet."
+            },
+            "organisations": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "country": {
+                    "type": "string"
+                  },
+                  "what": {
+                    "type": "string"
+                  },
+                  "links": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "label",
+                        "url"
+                      ],
+                      "properties": {
+                        "label": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri",
+                          "pattern": "^https?://"
+                        },
+                        "checked": {
+                          "type": "string",
+                          "description": "Date (YYYY-MM-DD) the link was last confirmed to resolve."
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "rabbit_holes": {
+          "type": "object",
+          "additionalProperties": false,
+          "title": "8. Rabbit holes",
+          "description": "3-5 next ideas this one links to, so learners choose their own path. If nothing in this layer has been verified yet, set status to \"not yet added\" and leave the content fields empty.",
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "added",
+                "partial",
+                "not yet added"
+              ],
+              "description": "added = layer complete; partial = some verified content; not yet added = nothing verified yet."
+            },
+            "items": {
+              "type": "array",
+              "minItems": 0,
+              "maxItems": 5,
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "name"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "idea_id": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "description": "id of the linked idea file, or null if not scaffolded yet."
+                  },
+                  "index_slug": {
+                    "type": "string",
+                    "description": "slug in ideas/index.json, if the idea is on the Adler spine."
+                  },
+                  "why": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "travelled": {
+          "type": "object",
+          "additionalProperties": false,
+          "title": "9. How the idea travelled",
+          "description": "Its history across places and time, with dates and routes, including its cultural flavours. If nothing in this layer has been verified yet, set status to \"not yet added\" and leave the content fields empty.",
+          "required": [
+            "status"
+          ],
+          "properties": {
+            "status": {
+              "enum": [
+                "added",
+                "partial",
+                "not yet added"
+              ],
+              "description": "added = layer complete; partial = some verified content; not yet added = nothing verified yet."
+            },
+            "narrative": {
+              "type": "string"
+            },
+            "stages": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "what"
+                ],
+                "properties": {
+                  "when": {
+                    "type": "string"
+                  },
+                  "where": {
+                    "type": "string"
+                  },
+                  "what": {
+                    "type": "string"
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "label",
+                        "url"
+                      ],
+                      "properties": {
+                        "label": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri",
+                          "pattern": "^https?://"
+                        },
+                        "checked": {
+                          "type": "string",
+                          "description": "Date (YYYY-MM-DD) the link was last confirmed to resolve."
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            },
+            "cultural_flavours": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "tradition",
+                  "flavour"
+                ],
+                "properties": {
+                  "tradition": {
+                    "type": "string"
+                  },
+                  "flavour": {
+                    "type": "string"
+                  },
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "label",
+                        "url"
+                      ],
+                      "properties": {
+                        "label": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "url": {
+                          "type": "string",
+                          "format": "uri",
+                          "pattern": "^https?://"
+                        },
+                        "checked": {
+                          "type": "string",
+                          "description": "Date (YYYY-MM-DD) the link was last confirmed to resolve."
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "last_checked": {
+          "type": "string"
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "link": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "url"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "checked": {
+          "type": "string",
+          "description": "Date (YYYY-MM-DD) the link was last confirmed to resolve."
+        }
+      }
+    },
+    "gearItems": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "item"
+        ],
+        "properties": {
+          "item": {
+            "type": "string"
+          },
+          "why": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "label",
+                "url"
+              ],
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "url": {
+                  "type": "string",
+                  "format": "uri",
+                  "pattern": "^https?://"
+                },
+                "checked": {
+                  "type": "string",
+                  "description": "Date (YYYY-MM-DD) the link was last confirmed to resolve."
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

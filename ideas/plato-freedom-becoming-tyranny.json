@@ -1,0 +1,148 @@
+{
+  "id": "plato-freedom-becoming-tyranny",
+  "name": "Plato on freedom becoming tyranny",
+  "summary": "In Plato's Republic, Books VIII-IX, Socrates argues that a democracy's extreme freedom turns into tyranny, and that the person ruled by every desire, who calls this freedom, is not free but enslaved to appetite.",
+  "spine": {
+    "adler_ideas": [
+      "Liberty",
+      "Tyranny and Despotism"
+    ],
+    "traditions": [
+      "Ancient Greek philosophy"
+    ],
+    "seed": true
+  },
+  "layers": {
+    "origin": {
+      "status": "added",
+      "thinkers": [
+        {
+          "name": "Plato",
+          "dates": "429?–347 BCE",
+          "tradition": "Ancient Greek philosophy",
+          "source": {
+            "label": "Plato (Stanford Encyclopedia of Philosophy)",
+            "url": "https://plato.stanford.edu/entries/plato/",
+            "checked": "2026-12-30"
+          }
+        }
+      ],
+      "primary_sources": [
+        {
+          "work": "Republic",
+          "section": "Books VIII-IX",
+          "text": "Socrates says tyranny grows out of democracy, and describes the democratic city and the democratic person as prizing freedom above all. In Book IX he describes the tyrannical person as ruled by a master passion and the most enslaved of all.",
+          "text_type": "paraphrase",
+          "translator": "English text on Perseus: Plato in Twelve Volumes, Vols. 5 & 6, translated by Paul Shorey (Harvard University Press / William Heinemann, 1969 printing)",
+          "link": {
+            "label": "Plato, Republic, Book 8 (Perseus Digital Library)",
+            "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D8",
+            "checked": "2026-12-30"
+          }
+        },
+        {
+          "work": "Republic",
+          "section": "Book IX",
+          "text_type": "paraphrase",
+          "text": "Book IX continues with the tyrannical person and asks who is happiest and who is most miserable.",
+          "link": {
+            "label": "Plato, Republic, Book 9 (Perseus Digital Library)",
+            "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D9",
+            "checked": "2026-12-30"
+          }
+        }
+      ],
+      "explanation": "Plato has Socrates trace how cities and souls decline from the best constitution through timocracy, oligarchy and democracy to tyranny. Democracy, he argues, fills with an excess of freedom, and that excess turns into its opposite, tyranny. The matching democratic person treats every desire as equal and calls doing whatever one likes freedom. The tyrannical person is ruled by one master desire and, for Plato, is the least free of all."
+    },
+    "modern_content": {
+      "status": "added",
+      "items": [
+        {
+          "title": "Plato's Warning About Freedom",
+          "creator": "Albert Opdahl",
+          "format": "YouTube Short",
+          "url": "https://youtube.com/shorts/wWgXzF2rcTQ",
+          "creator_channel": "https://www.youtube.com/@Life__Optimized.",
+          "note": "Seed clip for this idea.",
+          "checked": "2026-12-30"
+        }
+      ]
+    },
+    "adult_book": {
+      "status": "partial",
+      "books": [
+        {
+          "title": "Republic",
+          "author": "Plato",
+          "translator": "G. M. A. Grube, revised by C. D. C. Reeve",
+          "publisher": "Hackett Publishing",
+          "isbn13": "9780872201361",
+          "note": "Second edition, 1992.",
+          "retailers": {
+            "booktopia": "https://www.booktopia.com.au/republic-plato/book/9780872201361.html",
+            "qbd": null,
+            "amazon_au": "https://www.amazon.com.au/Republic-Plato/dp/0872201368"
+          },
+          "retailers_note": "QBD Books: not yet added (no QBD product page for this edition could be confirmed)."
+        }
+      ]
+    },
+    "kids_framing": {
+      "status": "added",
+      "ages_5_8": "If the iPad decides when you stop playing, who's really the boss?",
+      "ages_9_12": "Plato noticed that doing whatever you feel like, whenever you feel like it, can look like freedom. But if you can't say no to the next video, the next snack or the next dare, who is choosing: you, or the urge? Plato thought real freedom means you are the one in charge of you.",
+      "talk_about_it": "When is saying \"no\" to yourself actually a kind of freedom?"
+    },
+    "gear": {
+      "status": "not yet added"
+    },
+    "network": {
+      "status": "not yet added"
+    },
+    "businesses": {
+      "status": "not yet added"
+    },
+    "rabbit_holes": {
+      "status": "added",
+      "items": [
+        {
+          "name": "Liberty",
+          "idea_id": null,
+          "index_slug": "liberty",
+          "why": "Adler's Great Idea about freedom, which Plato tests in Republic VIII."
+        },
+        {
+          "name": "Tyranny and Despotism",
+          "idea_id": null,
+          "index_slug": "tyranny-and-despotism",
+          "why": "Where Plato says unchecked freedom in a democracy ends up."
+        },
+        {
+          "name": "Democracy",
+          "idea_id": null,
+          "index_slug": "democracy",
+          "why": "The constitution Plato says tyranny grows out of."
+        },
+        {
+          "name": "Desire",
+          "idea_id": null,
+          "index_slug": "desire",
+          "why": "The democratic and tyrannical souls are described by which desires rule them."
+        },
+        {
+          "name": "Temperance",
+          "idea_id": null,
+          "index_slug": "temperance",
+          "why": "Self-control, the ability to say no to yourself, is the other side of Plato's warning."
+        }
+      ]
+    },
+    "travelled": {
+      "status": "not yet added"
+    }
+  },
+  "review": {
+    "last_checked": "2026-12-30",
+    "notes": "Links checked on 30 Dec 2026. Plato's dates follow the Stanford Encyclopedia of Philosophy. The kids framing for ages 5-8 is Justin's example wording."
+  }
+}
