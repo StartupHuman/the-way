@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/StartupHuman/all-the-ways/blob/main/schema/idea.schema.json",
-  "title": "All the Ways: one idea",
+  "$id": "https://github.com/StartupHuman/the-way/blob/main/schema/idea.schema.json",
+  "title": "The Way: one idea",
   "description": "One big idea, scaffolded in nine layers. Every person, book, business and link must be real and verified; otherwise the layer stays \"not yet added\".",
   "type": "object",
   "additionalProperties": false,

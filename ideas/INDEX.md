@@ -1,4 +1,4 @@
-# All the Ways: idea index
+# The Way: idea index
 
 Starting spine: Mortimer J. Adler's 102 Great Ideas (A Syntopicon, 1952), by name only. Non-Western and modern ideas will be added alongside them. "Scaffolded" means the idea has its own file in `ideas/`.
 

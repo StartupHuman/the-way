@@ -1,16 +1,16 @@
-# All the Ways
+# The Way
 
 **The biggest wisdom in the world, for little kids everywhere.**
 
 *This is the way? These are all the ways. Pick yours.*
 
-All the Ways is an open curriculum and dataset of the big ideas in human history, old and new and from every culture. Each idea is scaffolded the same way, for kids and the adults around them.
+The Way is an open curriculum and dataset of the big ideas in human history, old and new and from every culture. Each idea is scaffolded the same way, for kids and the adults around them.
 
 It is a map, not a course: "here are all the rabbit holes, which one are you going to go down?" Choice is the cornerstone. There is no forced learning, no required order and no required pace. Learners pick.
 
 The choice philosophy is inspired by Paul Millerd's book *The Pathless Path*.
 
-All the Ways is an open-source project from [Startup Human](https://startuphuman.app). Startup Human's other products, including Scholr, Version One, Personal OS and the storybooks, live at startuphuman.app.
+The Way is an open-source project from [Startup Human](https://startuphuman.app). Startup Human's other products, including Scholr, Version One, Personal OS and the storybooks, live at startuphuman.app.
 
 ## The nine layers
 
@@ -36,7 +36,7 @@ The first seed idea is [Plato on freedom becoming tyranny](ideas/plato-freedom-b
 
 - Every person, book, business, quote and link must be real and verified. If a layer cannot be verified, it is left as `"status": "not yet added"`. There is no placeholder or invented content.
 - Quotes are marked as direct quotes or paraphrases.
-- Moral philosophy that began in religions is explained respectfully, on its own terms, as what believers hold and why it matters to them. All the Ways never proselytises and never mocks.
+- Moral philosophy that began in religions is explained respectfully, on its own terms, as what believers hold and why it matters to them. The Way never proselytises and never mocks.
 - Science, including cosmology, must be accurate.
 - People facing serious public misconduct allegations are not included.
 

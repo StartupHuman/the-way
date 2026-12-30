@@ -1,4 +1,4 @@
-# Contributing to All the Ways
+# Contributing to The Way
 
 Thanks for helping map the big ideas. Contributions of new ideas, missing layers, corrections and translations are welcome.
 
