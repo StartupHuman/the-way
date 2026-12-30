@@ -16,6 +16,8 @@ The way is found by engaging with ideas, and by learning to tell the difference 
 
 So The Way encourages intellectual and moral complexity. It encourages cross-cultural understanding that isn't built on platitudes and signalling, but on actually knowing each other's cultures, beliefs and languages. It means wrestling with the places where ideas that sometimes disagree intersect, to find a meaningful, personal, workable synthesis: a personal philosophy to guide the living of a meaningful life.
 
+Yes, "The Way" has religious echoes, and that's deliberate. We'd rather invite the question than run from it. A lot of the world's problems come from not knowing: a lack of intellectual complexity, and of real wrestling with the ideas real people actually hold. Where philosophy is concerned, our intent isn't to say "it's this, do it like this". It's to raise complex, deep-thinking people who understand why these ideas exist in the real world, who know their neighbours' religions and philosophies, and who have more empathy for them because of it.
+
 — Justin Allingham, founder of Startup Human
 
 It is a map, not a course: "here are all the rabbit holes, which one are you going to go down?" Choice is the cornerstone. There is no forced learning, no required order and no required pace. Learners pick.
