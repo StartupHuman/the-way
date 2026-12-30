@@ -8,6 +8,16 @@
 
 The Way is an open curriculum and dataset of the big ideas in human history, old and new and from every culture. Each idea is scaffolded the same way, for kids and the adults around them.
 
+## Why it's called The Way
+
+The Way isn't *the* way, and it isn't one prepackaged way handed to you. Your way is in amongst all the others, the same way you as a person are in amongst all the others. It plays with the mind a little, deliberately.
+
+The way is found by engaging with ideas, and by learning to tell the difference between what resonates with you and what doesn't, what works for you and what doesn't, and what you believe is moral and what isn't.
+
+So The Way encourages intellectual and moral complexity. It encourages cross-cultural understanding that isn't built on platitudes and signalling, but on actually knowing each other's cultures, beliefs and languages. It means wrestling with the places where ideas that sometimes disagree intersect, to find a meaningful, personal, workable synthesis: a personal philosophy to guide the living of a meaningful life.
+
+— Justin Allingham, founder of Startup Human
+
 It is a map, not a course: "here are all the rabbit holes, which one are you going to go down?" Choice is the cornerstone. There is no forced learning, no required order and no required pace. Learners pick.
 
 The choice philosophy is inspired by Paul Millerd's book *The Pathless Path*.
