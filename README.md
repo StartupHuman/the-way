@@ -2,7 +2,9 @@
 
 **The biggest wisdom in the world, for little kids everywhere.**
 
-*This is the way? These are all the ways. Choose yours, on purpose, from everything around you.*
+*All the ways people have chosen, from everything around them.*  
+*Your way is in there.*  
+*You only find it if you look.*
 
 The Way is an open curriculum and dataset of the big ideas in human history, old and new and from every culture. Each idea is scaffolded the same way, for kids and the adults around them.
 
