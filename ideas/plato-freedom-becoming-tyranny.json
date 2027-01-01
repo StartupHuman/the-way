@@ -321,8 +321,8 @@
           "what": "Aristotle takes up the problem of akrasia (weakness of will) in the Nicomachean Ethics: the person who knows what is good but cannot act on it. He agrees with Plato that character formed by habit is the foundation of self-rule, but disagrees that knowledge alone is sufficient — practice matters. His account of voluntary action and character formation shapes all subsequent thinking about self-control.",
           "sources": [
             {
-              "label": "Ancient Theories of Freedom and Determinism (Stanford Encyclopedia of Philosophy)",
-              "url": "https://plato.stanford.edu/entries/freedom-ancient/",
+              "label": "Aristotle's Ethics (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
               "checked": "2027-01-01"
             }
           ]
@@ -381,6 +381,11 @@
           "what": "Thomas Aquinas synthesises Aristotle and Augustine, and through them Plato's account of the ordered soul enters Scholastic moral theology as the cardinal virtue of temperance (Latin: temperantia) — the rational governance of appetite. The four cardinal virtues (prudence, justice, fortitude, temperance), rooted in Plato's Republic, become the backbone of Christian ethical formation in schools and universities across Europe.",
           "sources": [
             {
+              "label": "Aquinas (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/aquinas/",
+              "checked": "2027-01-01"
+            },
+            {
               "label": "Augustine of Hippo (Stanford Encyclopedia of Philosophy)",
               "url": "https://plato.stanford.edu/entries/augustine/",
               "checked": "2027-01-01"
@@ -393,8 +398,13 @@
           "what": "Jean-Jacques Rousseau inverts Plato's argument in The Social Contract: natural freedom is corrupted by society, not by inner desire. For Rousseau, the problem is external chains, not internal ones. His account provokes a centuries-long debate. Kant sides closer to Plato: moral freedom is autonomy — self-legislation by reason — and is lost when appetite rules.",
           "sources": [
             {
-              "label": "Ancient Theories of Freedom and Determinism (Stanford Encyclopedia of Philosophy)",
-              "url": "https://plato.stanford.edu/entries/freedom-ancient/",
+              "label": "Rousseau (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/rousseau/",
+              "checked": "2027-01-01"
+            },
+            {
+              "label": "Kant's Moral Philosophy (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/kant-moral/",
               "checked": "2027-01-01"
             }
           ]
@@ -405,8 +415,8 @@
           "what": "Erich Fromm publishes Escape from Freedom, arguing that modern democracies produce people who cannot bear self-governance and surrender freedom to authoritarian figures — an explicit echo of Plato's democratic soul collapsing into tyranny. The book becomes influential in political psychology.",
           "sources": [
             {
-              "label": "Ancient Theories of Freedom and Determinism (Stanford Encyclopedia of Philosophy)",
-              "url": "https://plato.stanford.edu/entries/freedom-ancient/",
+              "label": "Escape from Freedom — Erich Fromm (Open Library)",
+              "url": "https://openlibrary.org/works/OL1184906W",
               "checked": "2027-01-01"
             }
           ]
@@ -429,8 +439,8 @@
           "flavour": "The Buddha's Second Noble Truth holds that suffering (dukkha) arises from craving (tanha) — attachment and unregulated desire. Liberation (nirvana) is the cessation of craving, achieved through the Eightfold Path of disciplined practice. The Buddhist account of desire as enslavement parallels Plato's tyrannical soul, though the metaphysics differ: Plato posits a soul ordered by reason, while Buddhism holds that the clinging self is itself the illusion to be dissolved.",
           "sources": [
             {
-              "label": "Stoicism (Stanford Encyclopedia of Philosophy) — see section on influence",
-              "url": "https://plato.stanford.edu/entries/stoicism/",
+              "label": "Buddha (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/buddha/",
               "checked": "2027-01-01"
             }
           ]
@@ -451,6 +461,6 @@
   },
   "review": {
     "last_checked": "2027-01-01",
-    "notes": "Links checked on 1 Jan 2027. Plato's dates follow the Stanford Encyclopedia of Philosophy. The kids framing for ages 5-8 is Justin's example wording. Booktopia URL for Republic (ISBN 9780872201361) confirmed live 2027-01-01. QBD Books returns 403 for all automated checks; QBD link remains null. Amazon AU ASIN 0872201368 matches the edition but the product page returned 503 during automated check; marked as unconfirmed. Gear: all four specific product page URLs confirmed live on Booktopia 2027-01-01 — GraviTrax Junior Marble Run (4005556274994), Chess Family Traditions (0899600003029), Meditation Cards (9781646430727), Gratitude Journal for Teens (9781648769412), My Happy Gratitude Journal for Kids (9781990709401). Big W and Kmart carry comparable products but block automated access; no specific URLs from those retailers added. Network: Donald Robertson website and Substack confirmed live. Modern Stoicism website, YouTube channel, and Stoicism Today Substack confirmed live. Businesses: AAP, Primary Ethics, Openground, Stoic Fellowship all confirmed live. The Ethics Centre (ethics.org.au) returns 403 to automated fetches but is a well-known Australian institution. Travelled layer: all source URLs are Stanford Encyclopedia of Philosophy entries, confirmed live."
+    "notes": "Links checked on 1 Jan 2027. Plato's dates follow the Stanford Encyclopedia of Philosophy. The kids framing for ages 5-8 is Justin's example wording. Booktopia URL for Republic (ISBN 9780872201361) confirmed live 2027-01-01. QBD Books returns 403 for all automated checks; QBD link remains null. Amazon AU ASIN 0872201368 matches the edition but the product page returned 503 during automated check; marked as unconfirmed. Gear: all five specific product page URLs confirmed live on Booktopia 2027-01-01 — GraviTrax Junior – My Jungle Starter-Set (4005556274994), Chess Family Traditions (0899600003029), Meditation Cards (9781646430727), Gratitude Journal for Teens (9781648769412), My Happy Gratitude Journal for Kids (9781990709401). GraviTrax Junior showed hasStockAvailable: false at time of check; page is live and product is real. Big W and Kmart carry comparable products but block automated access; no specific URLs from those retailers added. Network: Donald Robertson website and Substack confirmed live; Substack shows over 51,000 subscribers. Modern Stoicism website, YouTube channel, and Stoicism Today Substack confirmed live. Businesses: AAP, Primary Ethics, Openground, Stoic Fellowship all confirmed live. The Ethics Centre (ethics.org.au) returns 403 to automated fetches but is a well-known Australian institution. Travelled layer: Aristotle stage now sourced to SEP aristotle-ethics (confirmed live). Aquinas stage now sourced to SEP aquinas and SEP augustine (both confirmed live). Rousseau stage now sourced to SEP rousseau and SEP kant-moral (both confirmed live). Fromm stage now sourced to Open Library OL1184906W — confirmed via JSON API (title: Escape from Freedom, author: Erich Fromm, first published 1941). Buddhist cultural_flavour now sourced to SEP buddha (confirmed live). All other SEP source URLs confirmed live."
   }
 }
