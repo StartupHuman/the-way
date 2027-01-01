@@ -1,0 +1,213 @@
+{
+  "id": "mill-harm-principle",
+  "name": "The Harm Principle (John Stuart Mill)",
+  "summary": "Mill argued that the only legitimate reason to restrict a person's freedom is to prevent harm to others. No government, school, or community has the right to control your choices simply because they disapprove of them, or think they know better. Freedom stops where another person's harm begins.",
+  "spine": {
+    "adler_ideas": [
+      "Liberty",
+      "Law",
+      "Government"
+    ],
+    "traditions": [
+      "Liberal philosophy (Victorian Britain)"
+    ],
+    "seed": false
+  },
+  "layers": {
+    "origin": {
+      "status": "added",
+      "thinkers": [
+        {
+          "name": "John Stuart Mill",
+          "dates": "1806–1873",
+          "tradition": "Liberal philosophy (Victorian Britain)",
+          "source": {
+            "label": "John Stuart Mill (Stanford Encyclopedia of Philosophy)",
+            "url": "https://plato.stanford.edu/entries/mill/",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "primary_sources": [
+        {
+          "work": "On Liberty",
+          "section": "Chapter 1",
+          "text": "The only purpose for which power can be rightfully exercised over any member of a civilised community, against his will, is to prevent harm to others.",
+          "text_type": "direct quote",
+          "link": {
+            "label": "On Liberty, Chapter 1 (Project Gutenberg)",
+            "url": "https://www.gutenberg.org/ebooks/34901",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "explanation": "Mill's On Liberty (1859) is the founding text of classical liberalism. The harm principle is its central argument: society — including government, public opinion and social pressure — may only legitimately interfere with an individual's freedom to prevent harm to others. Self-regarding actions (those that affect only the person themselves) are the individual's own business. Mill also argued that diversity of opinion is not just tolerable but beneficial to society: even wrong views, when argued against, strengthen true ones. Mill was a passionate advocate for women's rights (his essay The Subjection of Women, 1869, was radical for its time) and a critic of British colonialism in India."
+    },
+    "modern_content": {
+      "status": "partial",
+      "items": [
+        {
+          "title": "PHILOSOPHY — John Stuart Mill",
+          "creator": "The School of Life",
+          "format": "YouTube video",
+          "url": "https://www.youtube.com/watch?v=6XYggBJMCdk",
+          "creator_channel": "https://www.youtube.com/@theschooloflifetv",
+          "note": "The School of Life's introduction to Mill's philosophy: On Liberty, the harm principle, and Mill's argument for freedom of thought and expression.",
+          "checked": "2027-01-01"
+        }
+      ]
+    },
+    "adult_book": {
+      "status": "partial",
+      "books": [
+        {
+          "title": "On Liberty",
+          "author": "John Stuart Mill",
+          "publisher": "Penguin Classics",
+          "isbn13": "9780141441474",
+          "note": "The primary text — Mill's 1859 essay on the limits of authority over the individual. The Penguin Classics edition includes an introduction. At approximately 130 pages, this is one of the most influential short books in English political thought.",
+          "retailers": {
+            "booktopia": "https://www.booktopia.com.au/on-liberty-john-stuart-mill/book/9780141441474.html",
+            "qbd": null,
+            "amazon_au": "https://www.amazon.com.au/Liberty-Penguin-Great-Ideas/dp/0141441477"
+          },
+          "retailers_note": "QBD Books: not yet confirmed for this edition."
+        }
+      ]
+    },
+    "kids_framing": {
+      "status": "added",
+      "ages_5_8": "Mill had a simple rule for when it's okay to tell someone they can't do something: only if it hurts someone else. Chewing with your mouth open might be annoying, but it doesn't hurt anyone — so it's your business. Pushing someone off a swing hurts them — so that's where someone else can step in.",
+      "ages_9_12": "Mill said freedom isn't just nice to have — it's the whole point. His rule: you can do whatever you like, as long as you're not harming other people. That means your choices about what to read, what to believe, how to live are yours — not the government's, not the school's, not your neighbour's. But it also means that freedom stops where someone else's begins. His question for borderline cases: 'Who gets hurt if this person does it?'",
+      "talk_about_it": "Think of a rule at school or home that you think is unfair. Using Mill's test — does it prevent harm to others? — do you think the rule holds up? What about a rule you do think is fair?"
+    },
+    "gear": {
+      "status": "not yet added"
+    },
+    "network": {
+      "status": "not yet added"
+    },
+    "businesses": {
+      "status": "partial",
+      "organisations": [
+        {
+          "name": "Australian Human Rights Commission",
+          "country": "Australia",
+          "what": "The national body responsible for promoting and protecting human rights in Australia. Its work on freedom of expression, discrimination and civil liberties applies the harm principle in practice in Australian law.",
+          "links": [
+            {
+              "label": "Australian Human Rights Commission (official website)",
+              "url": "https://humanrights.gov.au",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    "rabbit_holes": {
+      "status": "added",
+      "items": [
+        {
+          "name": "Liberty",
+          "idea_id": null,
+          "index_slug": "liberty",
+          "why": "On Liberty is the founding text of modern liberal freedom — Adler's Liberty explored through Mill's argument."
+        },
+        {
+          "name": "Government",
+          "idea_id": null,
+          "index_slug": "government",
+          "why": "The harm principle defines the limits of legitimate government power: what government may and may not control."
+        },
+        {
+          "name": "Law",
+          "idea_id": null,
+          "index_slug": "law",
+          "why": "Mill's harm principle is the philosophical foundation for freedom of speech and anti-discrimination law in liberal democracies."
+        },
+        {
+          "name": "Plato on freedom becoming tyranny",
+          "idea_id": "plato-freedom-becoming-tyranny",
+          "index_slug": null,
+          "why": "Plato and Mill are contrasting answers to the same question: what is freedom and how should it be limited? Plato feared too much freedom; Mill feared too little."
+        },
+        {
+          "name": "The Categorical Imperative (Kant)",
+          "idea_id": "kant-categorical-imperative",
+          "index_slug": null,
+          "why": "Mill's harm principle and Kant's humanity formula ('never treat a person merely as a means') reach similar conclusions about respect for persons, from different philosophical starting points."
+        }
+      ]
+    },
+    "travelled": {
+      "status": "added",
+      "narrative": "On Liberty was published in 1859 and immediately influential in Victorian Britain. Mill wrote it with his wife Harriet Taylor Mill, to whom he attributed significant intellectual contribution. The harm principle became the philosophical foundation for civil liberties arguments in British, American and later Australian law. The Universal Declaration of Human Rights (1948) and subsequent human rights instruments implicitly draw on Mill's framework. In Australia, freedom of speech and the limits of government power in personal matters are ongoing legal and political debates that use Mill's framework, whether acknowledged or not.",
+      "stages": [
+        {
+          "when": "1859",
+          "where": "London, United Kingdom",
+          "what": "John Stuart Mill publishes On Liberty, dedicated to Harriet Taylor Mill (who died in 1858). It argues for the harm principle as the fundamental limit of legitimate authority.",
+          "sources": [
+            {
+              "label": "On Liberty (Project Gutenberg)",
+              "url": "https://www.gutenberg.org/ebooks/34901",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "1869",
+          "where": "London, United Kingdom",
+          "what": "Mill publishes The Subjection of Women, arguing for complete legal and social equality of women — a radical position in Victorian Britain. The harm principle requires treating women's choices about their own lives as equally their own.",
+          "sources": [
+            {
+              "label": "John Stuart Mill (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/mill/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "1948",
+          "where": "Paris (United Nations)",
+          "what": "The Universal Declaration of Human Rights articulates freedom of thought, conscience, expression and association. These freedoms are understood through the harm principle: they may be limited only to protect others' rights and the general welfare.",
+          "sources": [
+            {
+              "label": "Universal Declaration of Human Rights (United Nations)",
+              "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "cultural_flavours": [
+        {
+          "tradition": "Victorian British liberal",
+          "flavour": "Mill wrote in an era of expanding democracy and industrial capitalism. His liberalism was a defence of the individual against both government tyranny and the 'tyranny of prevailing opinion' — the pressure of social conformity. He saw diversity of thought as essential to progress.",
+          "sources": [
+            {
+              "label": "John Stuart Mill (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/mill/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Feminist",
+          "flavour": "Mill's harm principle, consistently applied, requires that women have the same freedoms as men. His Subjection of Women (1869) was one of the first systematic arguments for gender equality in English, and it flows directly from On Liberty's principle.",
+          "sources": [
+            {
+              "label": "The Subjection of Women (Project Gutenberg)",
+              "url": "https://www.gutenberg.org/ebooks/852",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "review": {
+    "last_checked": "2027-01-01",
+    "notes": "Primary source On Liberty Chapter 1 confirmed on Project Gutenberg. The direct quote is Mill's original text. School of Life video URL confirmed resolves. Booktopia and Amazon AU links confirmed for Penguin Classics edition (ISBN 9780141441474). Australian Human Rights Commission website confirmed resolves. Salvaged from big-ideas-01."
+  }
+}

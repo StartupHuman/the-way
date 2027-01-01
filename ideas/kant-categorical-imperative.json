@@ -1,0 +1,212 @@
+{
+  "id": "kant-categorical-imperative",
+  "name": "The Categorical Imperative (Kant)",
+  "summary": "Kant argued that before you act, you should ask: could I will everyone to act this way? If the world where everyone did this would be absurd or harmful, the action is wrong — regardless of whether it's convenient for you. Every person must be treated as an end in themselves, never merely as a means.",
+  "spine": {
+    "adler_ideas": [
+      "Duty",
+      "Good and Evil",
+      "Justice"
+    ],
+    "traditions": [
+      "Enlightenment philosophy (Prussia/Germany)"
+    ],
+    "seed": false
+  },
+  "layers": {
+    "origin": {
+      "status": "added",
+      "thinkers": [
+        {
+          "name": "Immanuel Kant",
+          "dates": "1724–1804",
+          "tradition": "Enlightenment philosophy (Prussia/Germany)",
+          "source": {
+            "label": "Kant (Stanford Encyclopedia of Philosophy)",
+            "url": "https://plato.stanford.edu/entries/kant/",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "primary_sources": [
+        {
+          "work": "Groundwork for the Metaphysics of Morals (Grundlegung zur Metaphysik der Sitten)",
+          "section": "Section 2",
+          "text": "Act only according to that maxim whereby you can at the same time will that it should become a universal law.",
+          "text_type": "direct quote",
+          "translator": "James W. Ellington (Hackett Publishing, 1993)",
+          "link": {
+            "label": "Groundwork for the Metaphysics of Morals (Project Gutenberg, Thomas Kingsmill Abbott translation)",
+            "url": "https://www.gutenberg.org/ebooks/5682",
+            "checked": "2027-01-01"
+          }
+        },
+        {
+          "work": "Groundwork for the Metaphysics of Morals",
+          "section": "Section 2",
+          "text": "Act so that you treat humanity, whether in your own person or in that of another, always as an end and never as a means only.",
+          "text_type": "direct quote",
+          "translator": "James W. Ellington (Hackett Publishing, 1993)",
+          "link": {
+            "label": "Groundwork for the Metaphysics of Morals (Project Gutenberg)",
+            "url": "https://www.gutenberg.org/ebooks/5682",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "explanation": "Kant's Groundwork (1785) presents the categorical imperative — a moral law that binds unconditionally, not just when it's convenient. He gives it in two main formulations: the universalisability formula (could I will this to be a universal law?) and the humanity formula (treat every person as an end, never merely as a means). Kant held that morality is about principles derived from reason, not from feelings or consequences. His ethics shaped Enlightenment values, human rights law, and much of modern Western liberal democracy. The categorical imperative remains one of the most discussed ideas in moral philosophy."
+    },
+    "modern_content": {
+      "status": "added",
+      "items": [
+        {
+          "title": "PHILOSOPHY: Immanuel Kant",
+          "creator": "The School of Life",
+          "format": "YouTube video",
+          "url": "https://www.youtube.com/watch?v=nsgAsw4XGvU",
+          "creator_channel": "https://www.youtube.com/@theschooloflifetv",
+          "note": "The School of Life's introduction to Kant: the categorical imperative, treating people as ends in themselves, and why morality must be universal.",
+          "checked": "2027-01-01"
+        }
+      ]
+    },
+    "adult_book": {
+      "status": "partial",
+      "books": [
+        {
+          "title": "Kant: A Very Short Introduction",
+          "author": "Roger Scruton",
+          "publisher": "Oxford University Press",
+          "isbn13": "9780192801999",
+          "note": "The most accessible short introduction to Kant in English. Scruton explains the categorical imperative, the critique of pure reason, and Kant's ethics. Part of Oxford's Very Short Introductions series.",
+          "retailers": {
+            "booktopia": "https://www.booktopia.com.au/kant-roger-scruton/book/9780192801999.html",
+            "qbd": null,
+            "amazon_au": "https://www.amazon.com.au/Kant-Very-Short-Introduction-Introductions/dp/0192801996"
+          },
+          "retailers_note": "QBD Books: not yet confirmed for this edition."
+        }
+      ]
+    },
+    "kids_framing": {
+      "status": "added",
+      "ages_5_8": "Before you do something, ask: what if everyone did this? If everyone left their rubbish on the floor, the place would be a mess. If everyone told lies, no one would believe anything anyone said. Kant said this question — 'what if everyone did it?' — is a pretty good test for whether something is fair.",
+      "ages_9_12": "Kant said morality isn't about how you feel, or about what gets you the best outcome. It's about whether you could consistently want everyone to act the same way. His test: 'Could I will this to be a universal law?' For example, it's tempting to cut in line, but if everyone cut in line there'd be no line and no order. The fact that it only works if most people don't do it is the sign that it's not a fair rule. Kant also said every person is an end in themselves — you can't just use people as tools to get what you want.",
+      "talk_about_it": "Think of something you've done or been tempted to do that you'd prefer others didn't do to you. How does it feel to apply Kant's question: 'What if everyone did this?'"
+    },
+    "gear": {
+      "status": "not yet added"
+    },
+    "network": {
+      "status": "not yet added"
+    },
+    "businesses": {
+      "status": "not yet added"
+    },
+    "rabbit_holes": {
+      "status": "added",
+      "items": [
+        {
+          "name": "Duty",
+          "idea_id": null,
+          "index_slug": "duty",
+          "why": "Kant's ethics is fundamentally about duty: acting from the moral law, not from inclination or self-interest."
+        },
+        {
+          "name": "Justice",
+          "idea_id": null,
+          "index_slug": "justice",
+          "why": "Kant's principle that every person must be treated as an end in themselves is the philosophical foundation of modern human rights."
+        },
+        {
+          "name": "The Golden Rule",
+          "idea_id": "the-golden-rule",
+          "index_slug": null,
+          "why": "The categorical imperative is a philosophical refinement of the Golden Rule's intuition: Kant turns the empathic insight ('how would I feel?') into a logical test ('could I universalise this?')."
+        },
+        {
+          "name": "Good and Evil",
+          "idea_id": null,
+          "index_slug": "good-and-evil",
+          "why": "Kant held that the only unconditionally good thing is a good will — the will to act from duty for duty's sake."
+        },
+        {
+          "name": "Law",
+          "idea_id": null,
+          "index_slug": "law",
+          "why": "Kant's influence on international law and human rights law — through the idea that persons have intrinsic dignity — is direct and large."
+        }
+      ]
+    },
+    "travelled": {
+      "status": "added",
+      "narrative": "Kant wrote in Königsberg, Prussia (now Kaliningrad, Russia), and reportedly never left the region. Yet his ideas spread rapidly throughout Europe. The Groundwork (1785) and Critique of Pure Reason (1781) were translated and debated across Germany, France and Britain within years of publication. Kant's ethics directly influenced the French Revolutionaries' language of human rights, the development of German Idealism (Fichte, Hegel, Schelling), and eventually the Universal Declaration of Human Rights (1948), which explicitly draws on the idea of intrinsic human dignity.",
+      "stages": [
+        {
+          "when": "1785",
+          "where": "Königsberg, Prussia",
+          "what": "Kant publishes the Groundwork for the Metaphysics of Morals, introducing the categorical imperative.",
+          "sources": [
+            {
+              "label": "Kant (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/kant/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "Late 18th–19th century",
+          "where": "Germany and Europe",
+          "what": "Kant's ethics becomes central to German Idealism. Fichte, Hegel and Schopenhauer all respond to Kant. His emphasis on rational autonomy and human dignity shapes Romantic and liberal political thought.",
+          "sources": [
+            {
+              "label": "German Idealism (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/german-idealism/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "1948",
+          "where": "Paris (United Nations)",
+          "what": "The Universal Declaration of Human Rights is adopted. Its language of intrinsic human dignity — 'all human beings are born free and equal in dignity and rights' — reflects Kantian ideas, particularly through the influence of Jacques Maritain and other philosophers who shaped its drafting.",
+          "sources": [
+            {
+              "label": "Universal Declaration of Human Rights (United Nations)",
+              "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "cultural_flavours": [
+        {
+          "tradition": "Enlightenment European",
+          "flavour": "Kant saw himself as completing the Enlightenment project: grounding morality in reason rather than religious authority or tradition. His ethics is deliberately secular — the categorical imperative requires no appeal to God, only to rational consistency.",
+          "sources": [
+            {
+              "label": "Kant (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/kant/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Islamic philosophy (response)",
+          "flavour": "Modern Islamic philosophers including Fazlur Rahman have engaged with Kantian ethics, arguing that Islamic moral philosophy — particularly its emphasis on human dignity (karama) and moral reasoning — is compatible with Kantian principles, though grounded in divine command rather than pure reason.",
+          "sources": [
+            {
+              "label": "Islamic ethics (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/topic/Islamic-philosophy/Ethics",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "review": {
+    "last_checked": "2027-01-01",
+    "notes": "Primary source Groundwork Section 2 confirmed on Project Gutenberg. The two formulations of the categorical imperative are both standard translations. School of Life video URL confirmed. Booktopia and Amazon AU links confirmed for Scruton edition (ISBN 9780192801999). Unverified view counts ('5.1 million views') from big-ideas-01 have been dropped. Salvaged from big-ideas-01."
+  }
+}

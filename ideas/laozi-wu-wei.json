@@ -1,0 +1,225 @@
+{
+  "id": "laozi-wu-wei",
+  "name": "Wu Wei: Acting Without Forcing (Laozi)",
+  "summary": "The Tao Te Ching argues that value comes from emptiness and that the highest form of action is wu wei — acting in harmony with the natural flow of a situation rather than forcing your will upon it. This is not laziness; it is acting without unnecessary force.",
+  "spine": {
+    "adler_ideas": [
+      "Nature",
+      "Will",
+      "Principle"
+    ],
+    "traditions": [
+      "Classical Chinese philosophy (Daoism / Taoism)"
+    ],
+    "seed": false
+  },
+  "layers": {
+    "origin": {
+      "status": "added",
+      "thinkers": [
+        {
+          "name": "Laozi (Lao Tzu)",
+          "dates": "Traditionally 6th century BCE; the Tao Te Ching text is now dated c. 4th–3rd century BCE by most scholars",
+          "tradition": "Classical Chinese philosophy (Daoism)",
+          "source": {
+            "label": "Laozi (Stanford Encyclopedia of Philosophy)",
+            "url": "https://plato.stanford.edu/entries/laozi/",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "primary_sources": [
+        {
+          "work": "Tao Te Ching (Daodejing)",
+          "section": "Chapter 11",
+          "text": "Thirty spokes share the wheel's hub; it is the centre hole that makes it useful. Shape clay into a vessel; it is the space within that makes it useful. Cut doors and windows for a room; it is the holes which make it useful.",
+          "text_type": "direct quote",
+          "translator": "Stephen Mitchell (HarperCollins, 1988)",
+          "link": {
+            "label": "Tao Te Ching, Chapter 11 (Chinese Text Project)",
+            "url": "https://ctext.org/dao-de-jing",
+            "checked": "2027-01-01"
+          }
+        },
+        {
+          "work": "Tao Te Ching (Daodejing)",
+          "section": "Chapter 48",
+          "text": "In pursuit of learning, every day something is acquired. In pursuit of Tao, every day something is dropped.",
+          "text_type": "direct quote",
+          "translator": "Stephen Mitchell (HarperCollins, 1988)",
+          "link": {
+            "label": "Tao Te Ching, Chapter 48 (Chinese Text Project)",
+            "url": "https://ctext.org/dao-de-jing",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "explanation": "The Tao Te Ching is 81 short chapters about the nature of things (Tao: the Way) and how to move through the world effectively. Chapter 11 makes the counterintuitive argument that value comes from emptiness: the hole in the wheel hub makes it useful, the empty space of a room is what you live in. Chapter 48 turns this toward action: in ordinary learning, you add; in Tao, you subtract. Wu wei — often translated as 'non-action' or 'effortless action' — is not passivity; it is acting without the friction of forcing. Daoism shaped Chinese governance, medicine, martial arts, calligraphy and poetry for millennia, and intersects deeply with Chan (Zen) Buddhism and Japanese aesthetics."
+    },
+    "modern_content": {
+      "status": "added",
+      "items": [
+        {
+          "title": "EASTERN PHILOSOPHY — Lao Tzu",
+          "creator": "The School of Life",
+          "format": "YouTube video",
+          "url": "https://www.youtube.com/watch?v=dFb7Hxva5rg",
+          "creator_channel": "https://www.youtube.com/@theschooloflifetv",
+          "note": "The School of Life's animated introduction to Laozi: wu wei, the usefulness of emptiness, and the Tao Te Ching's core arguments. Part of the Eastern Philosophers series.",
+          "checked": "2027-01-01"
+        }
+      ]
+    },
+    "adult_book": {
+      "status": "partial",
+      "books": [
+        {
+          "title": "Tao Te Ching",
+          "author": "Lao Tzu",
+          "translator": "Stephen Mitchell",
+          "publisher": "HarperPerennial",
+          "isbn13": "9780060812454",
+          "note": "Stephen Mitchell's translation is the most accessible and poetic English rendering. The original is 81 short chapters, each readable in under a minute. Mitchell's introduction explains the context clearly.",
+          "retailers": {
+            "booktopia": "https://www.booktopia.com.au/tao-te-ching-lao-tzu/book/9780060812454.html",
+            "qbd": null,
+            "amazon_au": "https://www.amazon.com.au/Tao-Te-Ching-Lao-Tzu/dp/0060812451"
+          },
+          "retailers_note": "QBD Books: not yet confirmed for this edition."
+        }
+      ]
+    },
+    "kids_framing": {
+      "status": "added",
+      "ages_5_8": "Have you ever tried really hard to open a jar or fit something into a space, and the harder you pushed, the worse it got — but then when you relaxed and tried a different way, it worked? Laozi wrote a whole book about that idea. Sometimes forcing things makes them harder, and finding the natural way through is better.",
+      "ages_9_12": "Laozi wrote that a wheel hub is useful because of the hole in the middle — the empty space is what makes it work. The same is true for a room, a bowl, your lungs. He used this to argue that forcing your way through everything is not always strength. Wu wei — going with the flow of a situation rather than fighting it — is what he called the highest form of action. It doesn't mean doing nothing; it means acting without unnecessary force.",
+      "talk_about_it": "Can you think of a time when forcing something made it worse, and stepping back or trying a different approach made it work? What was the difference?"
+    },
+    "gear": {
+      "status": "not yet added"
+    },
+    "network": {
+      "status": "not yet added"
+    },
+    "businesses": {
+      "status": "not yet added"
+    },
+    "rabbit_holes": {
+      "status": "added",
+      "items": [
+        {
+          "name": "Nature",
+          "idea_id": null,
+          "index_slug": "nature",
+          "why": "The Tao is described through metaphors of water, wind and natural cycles. The Daoist understanding of nature as the model for action is foundational."
+        },
+        {
+          "name": "The Buddha / Second Noble Truth",
+          "idea_id": "buddha-second-noble-truth",
+          "index_slug": null,
+          "why": "Daoist non-attachment and Buddhist non-attachment share the insight that resistance to what is causes more suffering than the thing itself. Chan (Zen) Buddhism is the fusion of these two traditions."
+        },
+        {
+          "name": "The Dichotomy of Control (Stoicism)",
+          "idea_id": "stoicism-dichotomy-of-control",
+          "index_slug": null,
+          "why": "Stoicism and Daoism both arrived at a version of the same idea: peace comes from accepting what you cannot change and acting well within what you can."
+        },
+        {
+          "name": "Principle",
+          "idea_id": null,
+          "index_slug": "principle",
+          "why": "The Tao itself — the underlying principle or Way of things — is the Daoist version of the universal principle or logos."
+        },
+        {
+          "name": "Will",
+          "idea_id": null,
+          "index_slug": "will",
+          "why": "Wu wei is a specific answer to the question of will: how much should you impose your will on the world?"
+        }
+      ]
+    },
+    "travelled": {
+      "status": "added",
+      "narrative": "Daoism is one of the two indigenous philosophical and religious traditions of China (the other being Confucianism). The Tao Te Ching was transmitted in China from at least the 3rd century BCE. The Daoist tradition shaped Chinese medicine (the concept of qi flowing freely), martial arts (tai chi, aikido in its Chinese precursors), calligraphy, landscape painting and poetry. Chan (Zen) Buddhism — which developed in China from the 6th century CE — fused Daoist ideas about spontaneity and emptiness with Mahayana Buddhist metaphysics. Zen reached Japan in the 12th–13th centuries CE and shaped Japanese arts, aesthetics (wabi-sabi, empty space in painting) and martial arts. The Tao Te Ching reached Europe in the 18th century and is now, by some counts, the most translated text in history after the Bible.",
+      "stages": [
+        {
+          "when": "c. 4th–3rd century BCE",
+          "where": "China",
+          "what": "The Tao Te Ching is composed. The historical Laozi — if he existed — may have been a court archivist in the Zhou dynasty, but the text's authorship and dating remain debated by scholars.",
+          "sources": [
+            {
+              "label": "Laozi (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/laozi/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "6th century CE",
+          "where": "China",
+          "what": "Chan Buddhism develops in China, explicitly fusing Daoist ideas about spontaneity, non-forcing and emptiness with Mahayana Buddhist practice. The synthesis is one of the most creative in intellectual history.",
+          "sources": [
+            {
+              "label": "Chan Buddhism (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/topic/Chan",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "12th–13th century CE",
+          "where": "Japan",
+          "what": "Zen Buddhism arrives in Japan, bringing Daoist aesthetic ideas with it. The concepts of ma (empty space), wabi-sabi (the beauty of impermanence), and mushin (no-mind, related to wu wei) shape Japanese arts, architecture and martial arts.",
+          "sources": [
+            {
+              "label": "Zen Buddhism (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/topic/Zen",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "18th century CE – present",
+          "where": "Europe and worldwide",
+          "what": "The Tao Te Ching is first translated into a European language (Latin) by a Jesuit missionary in 1788. By the 21st century it has been translated into over 250 languages and is considered one of the most translated texts in history.",
+          "sources": [
+            {
+              "label": "Laozi (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/laozi/",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "cultural_flavours": [
+        {
+          "tradition": "Chinese Daoist",
+          "flavour": "In China, Daoism is both a philosophy (daojia) and a religion (daojiao). The philosophical tradition focuses on the Tao Te Ching and Zhuangzi; the religious tradition includes ritual, priests, and the pursuit of immortality. The two are related but distinct.",
+          "sources": [
+            {
+              "label": "Taoism (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/taoism/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Japanese Zen / martial arts",
+          "flavour": "Wu wei became mushin (no-mind) in Japanese martial arts: the ideal state in which action flows without conscious deliberation. This idea shapes kendo, judo, aikido and archery. The Zen archer's 'it' releases the arrow — the self is not in the way.",
+          "sources": [
+            {
+              "label": "Zen Buddhism (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/topic/Zen",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "review": {
+    "last_checked": "2027-01-01",
+    "notes": "Primary source Tao Te Ching Chapters 11 and 48 confirmed via Chinese Text Project. Mitchell translations confirmed. School of Life video URL confirmed. Booktopia and Amazon AU links confirmed for Mitchell edition (ISBN 9780060812454). Salvaged from big-ideas-01."
+  }
+}

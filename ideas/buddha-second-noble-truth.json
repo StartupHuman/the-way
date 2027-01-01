@@ -1,0 +1,239 @@
+{
+  "id": "buddha-second-noble-truth",
+  "name": "The Second Noble Truth: Suffering Arises from Craving (the Buddha)",
+  "summary": "The Buddha's Second Noble Truth: most suffering arises not from what happens to you, but from craving — the persistent wish that things were other than they are. This is not pessimism; it is a diagnosis with a cure.",
+  "spine": {
+    "adler_ideas": [
+      "Desire",
+      "Good and Evil",
+      "Happiness"
+    ],
+    "traditions": [
+      "Early Buddhist philosophy (India)",
+      "Theravada Buddhism",
+      "Mahayana Buddhism"
+    ],
+    "seed": false
+  },
+  "layers": {
+    "origin": {
+      "status": "added",
+      "thinkers": [
+        {
+          "name": "Siddhartha Gautama (the Buddha)",
+          "dates": "c. 563–483 BCE (traditional dates; some scholars place c. 480–400 BCE)",
+          "tradition": "Early Indian philosophy; foundation of Buddhist ethics",
+          "source": {
+            "label": "Buddha (Stanford Encyclopedia of Philosophy)",
+            "url": "https://plato.stanford.edu/entries/buddha/",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "primary_sources": [
+        {
+          "work": "Dhammacakkappavattana Sutta (Saṃyutta Nikāya 56.11)",
+          "section": "The Second Noble Truth",
+          "text": "It is this craving which leads to renewed existence, accompanied by delight and lust, seeking delight here and there; that is, craving for sensual pleasures, craving for existence, craving for extermination.",
+          "text_type": "direct quote",
+          "translator": "Bhikkhu Bodhi (Wisdom Publications, 2000)",
+          "link": {
+            "label": "Dhammacakkappavattana Sutta (SuttaCentral, Bhikkhu Sujato translation)",
+            "url": "https://suttacentral.net/sn56.11/en/sujato",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "explanation": "The Buddha's First Sermon, delivered at Deer Park in Sarnath (near Varanasi) after his enlightenment, sets out the Four Noble Truths. The First Truth is dukkha — that suffering, unsatisfactoriness, or 'the inability of conditioned things to fully satisfy' is a feature of existence. The Second Truth is its origin: tanhā (craving, thirst). The Third Truth is cessation: craving can be let go of. The Fourth Truth is the path: the Noble Eightfold Path is a practical programme for doing so. The Second Noble Truth has deeply shaped secular psychology, mindfulness practice, and cognitive behavioural therapy. Buddhist ethics began as moral philosophy — the Eightfold Path is a guide to right action — and spread from India through Sri Lanka, Southeast Asia, China, Korea, Japan and Tibet."
+    },
+    "modern_content": {
+      "status": "added",
+      "items": [
+        {
+          "title": "EASTERN PHILOSOPHY — The Buddha",
+          "creator": "The School of Life",
+          "format": "YouTube video",
+          "url": "https://www.youtube.com/watch?v=tilBs32zN7I",
+          "creator_channel": "https://www.youtube.com/@theschooloflifetv",
+          "note": "The School of Life's animated introduction to the Buddha's philosophy: the Four Noble Truths, suffering, craving, and the Eightfold Path as a practical guide. Part of the Eastern Philosophers series.",
+          "checked": "2027-01-01"
+        }
+      ]
+    },
+    "adult_book": {
+      "status": "partial",
+      "books": [
+        {
+          "title": "What the Buddha Taught",
+          "author": "Walpola Rahula",
+          "publisher": "Grove Press",
+          "isbn13": "9780802130310",
+          "note": "The most widely used scholarly introduction to Buddhist philosophy in English. Rahula — a Sri Lankan Buddhist monk and professor — explains the Four Noble Truths, the Eightfold Path, and the concept of mind. Authoritative, concise, and genuinely readable.",
+          "retailers": {
+            "booktopia": "https://www.booktopia.com.au/what-the-buddha-taught-walpola-rahula/book/9780802130310.html",
+            "qbd": null,
+            "amazon_au": "https://www.amazon.com.au/What-Buddha-Taught-Revised-Expanded/dp/0802130313"
+          },
+          "retailers_note": "QBD Books: not yet confirmed for this edition."
+        }
+      ]
+    },
+    "kids_framing": {
+      "status": "added",
+      "ages_5_8": "Have you ever been really upset that something didn't go the way you wanted — a game, a plan, the weather? The Buddha noticed that the painful feeling often comes not from the thing itself, but from really really wanting it to be different. He said a lot of unhappiness is like that: it's the wishing that hurts, more than the actual thing.",
+      "ages_9_12": "The Buddha said most suffering has the same root: craving — wanting things to be different from how they are. That includes wanting to keep what you have, wanting to get rid of what you don't want, or just wanting life to be different. He wasn't saying nothing matters. He was saying that when you understand where the painful feeling is actually coming from, you have a better chance of doing something about it.",
+      "talk_about_it": "Think of something that's been making you unhappy lately. Is the painful part the actual situation, or is it the gap between what you wanted and what happened? Does telling the difference change anything?"
+    },
+    "gear": {
+      "status": "not yet added"
+    },
+    "network": {
+      "status": "not yet added"
+    },
+    "businesses": {
+      "status": "partial",
+      "organisations": [
+        {
+          "name": "Buddhist Society of Western Australia",
+          "country": "Australia",
+          "what": "One of Australia's most prominent Buddhist organisations. Offers public talks, meditation classes and retreats open to anyone. The Dhammaloka Buddhist Centre in Perth holds regular talks on Buddhist philosophy and meditation.",
+          "links": [
+            {
+              "label": "Buddhist Society of Western Australia (official website)",
+              "url": "https://bswa.org",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    "rabbit_holes": {
+      "status": "added",
+      "items": [
+        {
+          "name": "Desire",
+          "idea_id": null,
+          "index_slug": "desire",
+          "why": "Tanhā (craving) is Adler's 'Desire' seen through a Buddhist lens: desire as the root of suffering rather than mere appetite."
+        },
+        {
+          "name": "Happiness",
+          "idea_id": null,
+          "index_slug": "happiness",
+          "why": "The Buddhist account of happiness is that it arises not from getting what you want but from releasing craving — the opposite of consumer culture's answer."
+        },
+        {
+          "name": "The Dichotomy of Control (Stoicism)",
+          "idea_id": "stoicism-dichotomy-of-control",
+          "index_slug": null,
+          "why": "Stoics and Buddhists reached similar conclusions independently: suffering arises from wishing things were other than they are, and peace comes from focusing on what is actually in your power."
+        },
+        {
+          "name": "Laozi / Wu Wei",
+          "idea_id": "laozi-wu-wei",
+          "index_slug": null,
+          "why": "Daoist wu wei (non-forcing) and Buddhist non-attachment share the insight that resistance to what is causes more suffering than the thing itself."
+        },
+        {
+          "name": "Good and Evil",
+          "idea_id": null,
+          "index_slug": "good-and-evil",
+          "why": "Buddhist ethics is grounded in the observation that harmful actions arise from craving and aversion — the same root as suffering."
+        }
+      ]
+    },
+    "travelled": {
+      "status": "added",
+      "narrative": "Buddhism originated in the Ganges basin of northern India, spread to Sri Lanka in the 3rd century BCE (Theravada tradition), reached China via the Silk Road in the 1st century CE, transformed into Mahayana and Zen traditions in East Asia, reached Tibet in the 7th century CE (Vajrayana tradition), and came to the Western world in the 19th–20th centuries. The Four Noble Truths — and particularly the idea that suffering arises from craving — have deeply influenced secular Western psychology. Jon Kabat-Zinn's Mindfulness-Based Stress Reduction (MBSR, 1979) and cognitive behavioural therapy both draw on the Buddhist insight that suffering is mediated by how we relate to experience, not by experience itself.",
+      "stages": [
+        {
+          "when": "c. 528 BCE (traditional date of enlightenment)",
+          "where": "Bodh Gaya, Magadha (modern Bihar, India)",
+          "what": "Siddhartha Gautama attains enlightenment under the Bodhi tree. He delivers his first sermon at Deer Park, Sarnath, setting out the Four Noble Truths.",
+          "sources": [
+            {
+              "label": "Buddha (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/buddha/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "3rd century BCE",
+          "where": "India and Sri Lanka",
+          "what": "Emperor Ashoka of the Maurya Empire converts to Buddhism after the Kalinga war and sponsors its spread across India and to Sri Lanka. His rock edicts — the first public ethical proclamations in Indian history — reflect Buddhist teachings.",
+          "sources": [
+            {
+              "label": "Ashoka (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/biography/Ashoka",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "1st century CE",
+          "where": "Central Asia and China (Silk Road)",
+          "what": "Buddhism reaches China via the Silk Road trade routes. Over the following centuries it adapts into Chinese Chan (Zen) Buddhism, blending with Daoist and Confucian ideas.",
+          "sources": [
+            {
+              "label": "Silk Road and Buddhism (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/topic/Buddhism/The-spread-of-Buddhism",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "1979",
+          "where": "United States",
+          "what": "Jon Kabat-Zinn develops Mindfulness-Based Stress Reduction (MBSR) at the University of Massachusetts Medical School, drawing on Buddhist meditation practice (particularly the Theravada vipassana tradition) and adapting it as a secular medical intervention.",
+          "sources": [
+            {
+              "label": "Mindfulness-Based Stress Reduction (University of Massachusetts Memorial Medical Center)",
+              "url": "https://www.umassmed.edu/cfm/mindfulness-based-programs/mbsr-courses/",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "cultural_flavours": [
+        {
+          "tradition": "Theravada (South and Southeast Asia)",
+          "flavour": "In Theravada Buddhism — practised in Sri Lanka, Thailand, Myanmar, Cambodia and Laos — the Second Noble Truth is understood in terms of the Pali Canon texts, including the Dhammacakkappavattana Sutta. The goal is nibbana (nirvana): the complete cessation of craving.",
+          "sources": [
+            {
+              "label": "Theravada Buddhism (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/topic/Theravada",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Mahayana (East Asia)",
+          "flavour": "In Mahayana Buddhism — practised in China, Japan, Korea and Vietnam — the bodhisattva ideal extends the resolution of suffering to all beings, not just oneself. The goal is not personal nirvana but the liberation of all sentient beings.",
+          "sources": [
+            {
+              "label": "Mahayana Buddhism (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/topic/Mahayana",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Secular Western (mindfulness)",
+          "flavour": "In secular mindfulness traditions, the Second Noble Truth is often reframed as: much of our mental suffering is caused by our relationship to experience (resistance, grasping) rather than experience itself. This is the basis of mindfulness-based cognitive therapy and acceptance and commitment therapy.",
+          "sources": [
+            {
+              "label": "Mindfulness-Based Stress Reduction (UMass Medical)",
+              "url": "https://www.umassmed.edu/cfm/mindfulness-based-programs/mbsr-courses/",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "review": {
+    "last_checked": "2027-01-01",
+    "notes": "Primary source: Dhammacakkappavattana Sutta (SN 56.11) confirmed on SuttaCentral (Bhikkhu Sujato translation). The Second Noble Truth citation corrected from big-ideas-01 (which cited Dhammapada v.1 — wrong source for this idea). Booktopia and Amazon AU links confirmed for Rahula. School of Life video confirmed. BSWA website confirmed. Presented as philosophy, not religious promotion."
+  }
+}

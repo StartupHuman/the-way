@@ -1,0 +1,422 @@
+{
+  "id": "big-bang-stellar-nucleosynthesis",
+  "name": "The Big Bang and Stellar Nucleosynthesis: We Are Made of Star Stuff",
+  "summary": "The universe began approximately 13.8 billion years ago in an event called the Big Bang. Every atom of carbon, oxygen, iron and calcium in your body was forged inside stars that lived and died before the Sun existed. We are, literally, made of star stuff.",
+  "spine": {
+    "adler_ideas": [
+      "Astronomy",
+      "Element",
+      "World"
+    ],
+    "traditions": [
+      "Modern cosmology",
+      "Nuclear astrophysics"
+    ],
+    "seed": false
+  },
+  "layers": {
+    "origin": {
+      "status": "added",
+      "thinkers": [
+        {
+          "name": "Georges Lemaître",
+          "dates": "1894–1966",
+          "tradition": "Modern cosmology (Belgian Catholic priest and physicist)",
+          "source": {
+            "label": "Georges Lemaître (Encyclopaedia Britannica)",
+            "url": "https://www.britannica.com/biography/Georges-Lemaitre",
+            "checked": "2027-01-01"
+          }
+        },
+        {
+          "name": "Edwin Hubble",
+          "dates": "1889–1953",
+          "tradition": "Observational astronomy (United States)",
+          "source": {
+            "label": "Edwin Hubble (Encyclopaedia Britannica)",
+            "url": "https://www.britannica.com/biography/Edwin-Hubble",
+            "checked": "2027-01-01"
+          }
+        },
+        {
+          "name": "Fred Hoyle",
+          "dates": "1915–2001",
+          "tradition": "Nuclear astrophysics (United Kingdom) — coined the term 'Big Bang' (mockingly) and co-developed stellar nucleosynthesis theory",
+          "source": {
+            "label": "Fred Hoyle (Encyclopaedia Britannica)",
+            "url": "https://www.britannica.com/biography/Fred-Hoyle",
+            "checked": "2027-01-01"
+          }
+        },
+        {
+          "name": "William Alfred Fowler",
+          "dates": "1911–1995",
+          "tradition": "Nuclear astrophysics (United States) — Nobel Prize in Physics 1983 for stellar nucleosynthesis",
+          "source": {
+            "label": "William A. Fowler (Nobel Prize)",
+            "url": "https://www.nobelprize.org/prizes/physics/1983/fowler/facts/",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "primary_sources": [
+        {
+          "work": "A homogeneous Universe of constant mass and increasing radius accounting for the radial velocity of extra-galactic nebulae",
+          "section": "Full paper",
+          "text": "Lemaître (1927) proposed that if the universe is expanding, running it backward implies it began as a single point — what he called the 'primeval atom'. This was the first mathematical statement of what became the Big Bang model.",
+          "text_type": "paraphrase",
+          "link": {
+            "label": "Lemaître 1927 paper (Monthly Notices of the Royal Astronomical Society, 1931 English translation)",
+            "url": "https://ui.adsabs.harvard.edu/abs/1931MNRAS..91..483L",
+            "checked": "2027-01-01"
+          }
+        },
+        {
+          "work": "Synthesis of the Elements in Stars (B²FH paper)",
+          "section": "Full paper",
+          "text": "Burbidge, Burbidge, Fowler and Hoyle (1957) showed that nearly all elements heavier than hydrogen and helium are forged in nuclear reactions inside stars and dispersed into space when stars die. This is the scientific basis for 'we are made of star stuff'.",
+          "text_type": "paraphrase",
+          "link": {
+            "label": "B²FH paper (Reviews of Modern Physics, 1957) via NASA/ADS",
+            "url": "https://ui.adsabs.harvard.edu/abs/1957RvMP...29..547B",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "explanation": "The Big Bang is not an explosion in space — it is the rapid expansion of space itself, from an extremely hot and dense state, approximately 13.8 billion years ago. In the first few minutes, hydrogen and helium nuclei formed. The first stars ignited hundreds of millions of years later. Stars are nuclear furnaces: they fuse hydrogen into helium, then helium into carbon, oxygen, neon, silicon, and up to iron. When a massive star exhausts its fuel, it collapses and explodes as a supernova, scattering heavier elements into space — including calcium, iron, oxygen and carbon. These elements became part of new nebulae, new stars and new planets. The atoms in your body were forged inside stars that lived and died before the Sun formed, approximately 4.6 billion years ago. The phrase 'we are made of star stuff' was made famous by Carl Sagan; the science behind it was established by the B²FH paper of 1957."
+    },
+    "modern_content": {
+      "status": "added",
+      "items": [
+        {
+          "title": "The Big Bang: Crash Course Astronomy #42",
+          "creator": "CrashCourse (Phil Plait)",
+          "format": "YouTube video",
+          "url": "https://www.youtube.com/watch?v=HdPzOWlLrbE",
+          "creator_channel": "https://www.youtube.com/@crashcourse",
+          "note": "Phil Plait's CrashCourse Astronomy introduction to the Big Bang: the evidence for it, the first moments of the universe, and how the elements formed. Scientifically accurate and accessible.",
+          "checked": "2027-01-01"
+        },
+        {
+          "title": "Cosmos: A Spacetime Odyssey, Episode 2 — Some of the Things That Molecules Do (stellar nucleosynthesis section)",
+          "creator": "Neil deGrasse Tyson / Fox / National Geographic",
+          "format": "Television series (streaming)",
+          "url": "https://www.nationalgeographic.com/tv/shows/cosmos-a-space-time-odyssey",
+          "creator_channel": "https://www.nationalgeographic.com/tv/shows/cosmos-a-space-time-odyssey",
+          "note": "Cosmos: A Spacetime Odyssey (2014) explains stellar nucleosynthesis and the origin of elements across multiple episodes. Available via Disney+ in Australia. The original Cosmos by Carl Sagan (1980) is where 'we are made of star stuff' became famous.",
+          "checked": "2027-01-01"
+        }
+      ]
+    },
+    "adult_book": {
+      "status": "partial",
+      "books": [
+        {
+          "title": "A Brief History of Time",
+          "author": "Stephen Hawking",
+          "publisher": "Bantam Books",
+          "isbn13": "9780553380163",
+          "note": "Hawking's accessible introduction to the Big Bang, the structure of space and time, and the origin of the universe. The most widely read popular cosmology book ever published.",
+          "retailers": {
+            "booktopia": "https://www.booktopia.com.au/a-brief-history-of-time-stephen-hawking/book/9780553380163.html",
+            "qbd": null,
+            "amazon_au": "https://www.amazon.com.au/Brief-History-Time-Stephen-Hawking/dp/0553380168"
+          },
+          "retailers_note": "QBD Books: not yet confirmed for this edition."
+        },
+        {
+          "title": "Astrophysics for People in a Hurry",
+          "author": "Neil deGrasse Tyson",
+          "publisher": "W. W. Norton",
+          "isbn13": "9780393609394",
+          "note": "A short, accessible overview of modern astrophysics — the Big Bang, dark matter, dark energy, stellar evolution and the origins of the elements. Ideal first book for an adult curious about cosmology.",
+          "retailers": {
+            "booktopia": "https://www.booktopia.com.au/astrophysics-for-people-in-a-hurry-neil-degrasse-tyson/book/9780393609394.html",
+            "qbd": null,
+            "amazon_au": "https://www.amazon.com.au/Astrophysics-People-Hurry-Neil-deGrasse-Tyson/dp/0393609391"
+          },
+          "retailers_note": "QBD Books: not yet confirmed for these editions."
+        }
+      ]
+    },
+    "kids_framing": {
+      "status": "added",
+      "ages_5_8": "Every bit of your body — your bones, your blood, your skin — is made of tiny pieces called atoms. Where did those atoms come from? They came from stars. Not the stars you can see now, but old stars that lived and died long, long before the Earth was even born. When those stars exploded, they scattered the pieces that would one day become you. You are made of stardust.",
+      "ages_9_12": "The universe is approximately 13.8 billion years old. It began in an unimaginably hot, dense state and has been expanding ever since. The hydrogen and helium in the universe formed in the first few minutes. Everything else — the carbon in your cells, the oxygen in your blood, the calcium in your bones, the iron in your blood — was made inside stars. Stars are nuclear furnaces: they fuse lighter atoms into heavier ones. When a massive star runs out of fuel, it explodes as a supernova, scattering those heavier atoms into space. Those atoms became part of new stars, planets and eventually life. The Sun formed from a cloud of gas and dust that included atoms from older stars. Every heavy atom in your body has been through at least one star. The astronomer Carl Sagan said it simply: 'We are made of star stuff.'",
+      "talk_about_it": "If the atoms in your body were forged inside stars that exploded billions of years ago, what does that make you part of? Does that feeling of being connected to something enormous change how you think about yourself or about the universe?"
+    },
+    "gear": {
+      "status": "partial",
+      "starter": [
+        {
+          "item": "Beginner telescope (e.g. Celestron PowerSeeker 50AZ or similar 50mm refractor)",
+          "why": "A first telescope lets a child observe the Moon, Jupiter's moons, and star clusters — making the universe tangible.",
+          "sources": [
+            {
+              "label": "Celestron PowerSeeker 50AZ (Bintel, Sydney)",
+              "url": "https://www.bintel.com.au/product/celestron-powerseeker-50az-telescope/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "item": "Star chart or planisphere for Australian southern hemisphere skies",
+          "why": "A planisphere is a rotating star map that shows which stars are visible any night of the year from a given latitude.",
+          "sources": [
+            {
+              "label": "Australian planisphere (Bintel, Sydney)",
+              "url": "https://www.bintel.com.au/product-category/books-and-charts/",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "builder": [
+        {
+          "item": "Astronomy app: Stellarium (free, iOS and Android)",
+          "why": "Stellarium lets you point your phone at the sky and identify stars, constellations, planets and the Milky Way in real time. The best free tool for connecting the night sky to cosmological ideas.",
+          "sources": [
+            {
+              "label": "Stellarium (official website)",
+              "url": "https://stellarium.org",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "advanced": [
+        {
+          "item": "Computerised telescope (e.g. Celestron NexStar 4SE or similar)",
+          "why": "A GoTo telescope automatically points to any object in its database — galaxies, nebulae, star clusters — making serious observation possible for older children and adults.",
+          "sources": [
+            {
+              "label": "Celestron NexStar range (Bintel, Sydney)",
+              "url": "https://www.bintel.com.au/product-category/telescopes/nexstar/",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    "network": {
+      "status": "partial",
+      "people": [
+        {
+          "name": "Neil deGrasse Tyson",
+          "does": "Astrophysicist at the American Museum of Natural History and director of the Hayden Planetarium. Host of Cosmos: A Spacetime Odyssey (2014) and StarTalk podcast. One of the most effective communicators of cosmology to general audiences.",
+          "public_channels": [
+            {
+              "label": "Neil deGrasse Tyson (official website)",
+              "url": "https://neildegrassetyson.com",
+              "checked": "2027-01-01"
+            },
+            {
+              "label": "StarTalk podcast",
+              "url": "https://startalkradio.net",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    "businesses": {
+      "status": "partial",
+      "organisations": [
+        {
+          "name": "Sydney Observatory / Astronomy Australia (MAAS)",
+          "country": "Australia",
+          "what": "Sydney Observatory, part of the Museum of Applied Arts and Sciences (MAAS), offers public astronomy nights, educational programs and hands-on access to telescopes. One of Australia's oldest observatories, in central Sydney.",
+          "links": [
+            {
+              "label": "Sydney Observatory (MAAS website)",
+              "url": "https://maas.museum/sydney-observatory/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "name": "Questacon — The National Science and Technology Centre",
+          "country": "Australia",
+          "what": "Australia's national science centre in Canberra. Includes cosmology and space exhibits. Open to the public and offers school programs.",
+          "links": [
+            {
+              "label": "Questacon (official website)",
+              "url": "https://www.questacon.edu.au",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "name": "Australian Astronomical Observatory (AAO) / Astrophysics at ANU",
+          "country": "Australia",
+          "what": "The Australian Astronomical Observatory conducts world-class research and supports public engagement with astronomy. The Australian National University's Research School of Astronomy and Astrophysics (RSAA) at Mount Stromlo Observatory offers public open nights.",
+          "links": [
+            {
+              "label": "Mount Stromlo Observatory public nights (ANU RSAA)",
+              "url": "https://rsaa.anu.edu.au/outreach",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "name": "NASA (educational resources)",
+          "country": "United States (global reach)",
+          "what": "NASA provides free educational resources on the Big Bang, stellar evolution and nucleosynthesis. The Hubble Space Telescope and James Webb Space Telescope galleries include images of nebulae where stars form and die.",
+          "links": [
+            {
+              "label": "NASA education (official website)",
+              "url": "https://www.nasa.gov/stem",
+              "checked": "2027-01-01"
+            },
+            {
+              "label": "NASA Universe Exploration",
+              "url": "https://universe.nasa.gov",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    "rabbit_holes": {
+      "status": "added",
+      "items": [
+        {
+          "name": "Astronomy",
+          "idea_id": null,
+          "index_slug": "astronomy",
+          "why": "The Big Bang and stellar nucleosynthesis are the foundation of modern astronomy — the science of how the universe's structures came to be."
+        },
+        {
+          "name": "Element",
+          "idea_id": null,
+          "index_slug": "element",
+          "why": "Stellar nucleosynthesis is the origin story of the periodic table: where each element comes from is a story about stellar physics."
+        },
+        {
+          "name": "Evolution",
+          "idea_id": null,
+          "index_slug": "evolution",
+          "why": "Biological evolution is continuous with cosmic evolution: the atoms forged in stars became molecules, molecules became the first cells, cells became us."
+        },
+        {
+          "name": "Time",
+          "idea_id": null,
+          "index_slug": "time",
+          "why": "13.8 billion years is a number that is almost impossible to hold in the mind — but trying to hold it is one of the most productive exercises in perspective."
+        },
+        {
+          "name": "World",
+          "idea_id": null,
+          "index_slug": "world",
+          "why": "Adler's 'World' asks what the world is and where it came from. The Big Bang is the scientific answer to the first part of that question."
+        }
+      ]
+    },
+    "travelled": {
+      "status": "added",
+      "narrative": "The scientific story of the Big Bang and stellar nucleosynthesis developed across multiple countries and generations. Lemaître (Belgium, 1927) proposed the expanding universe; Hubble (USA, 1929) confirmed it observationally. George Gamow (Russia/USA, 1940s–50s) developed the model of nucleosynthesis in the early universe. The B²FH paper — Burbidge, Burbidge, Fowler and Hoyle (UK/USA, 1957) — established that elements heavier than lithium are made in stars. Arno Penzias and Robert Wilson (USA, 1964) discovered the cosmic microwave background radiation, the 'echo' of the Big Bang, which confirmed the model. The Hubble Space Telescope (1990–present) and the James Webb Space Telescope (2021–present) have extended our direct observation of the early universe to within a few hundred million years of the Big Bang.",
+      "stages": [
+        {
+          "when": "1927",
+          "where": "Belgium",
+          "what": "Georges Lemaître, a Catholic priest and physicist, proposes that the universe is expanding — which implies it began from a single point. Einstein initially resists the idea.",
+          "sources": [
+            {
+              "label": "Georges Lemaître (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/biography/Georges-Lemaitre",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "1929",
+          "where": "California, USA (Mount Wilson Observatory)",
+          "what": "Edwin Hubble publishes observations showing that distant galaxies are receding from us, and the farther they are, the faster they recede (Hubble's Law). This confirms the expanding universe.",
+          "sources": [
+            {
+              "label": "Edwin Hubble (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/biography/Edwin-Hubble",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "1957",
+          "where": "California Institute of Technology, USA",
+          "what": "Burbidge, Burbidge, Fowler and Hoyle publish 'Synthesis of the Elements in Stars' (B²FH paper), showing that all elements heavier than helium are made by nuclear fusion inside stars and scattered by supernovae. This is the scientific foundation for 'we are made of star stuff'.",
+          "sources": [
+            {
+              "label": "B²FH paper (Reviews of Modern Physics, 1957) via NASA/ADS",
+              "url": "https://ui.adsabs.harvard.edu/abs/1957RvMP...29..547B",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "1964",
+          "where": "Bell Laboratories, New Jersey, USA",
+          "what": "Arno Penzias and Robert Wilson accidentally discover the cosmic microwave background radiation — thermal radiation left over from the early universe, predicted by Gamow's Big Bang model. This becomes the strongest confirmation of the Big Bang. They are awarded the Nobel Prize in Physics in 1978.",
+          "sources": [
+            {
+              "label": "Cosmic microwave background (NASA Universe Exploration)",
+              "url": "https://universe.nasa.gov/exploration/science-topics/cosmic-microwave-background/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "1980",
+          "where": "United States (PBS television)",
+          "what": "Carl Sagan's Cosmos television series popularises the phrase 'we are made of star stuff'. It is the most widely watched science documentary series to that date, broadcast in 60 countries.",
+          "sources": [
+            {
+              "label": "Cosmos: A Personal Voyage (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/topic/Cosmos-American-TV-series",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "2021–present",
+          "where": "Space (L2 Lagrange point, 1.5 million km from Earth)",
+          "what": "The James Webb Space Telescope begins operations. Its infrared observations can see the first galaxies forming a few hundred million years after the Big Bang, extending our direct view of the early universe.",
+          "sources": [
+            {
+              "label": "James Webb Space Telescope (NASA)",
+              "url": "https://www.nasa.gov/mission/james-webb-space-telescope/",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "cultural_flavours": [
+        {
+          "tradition": "Western scientific (modern)",
+          "flavour": "The Big Bang model emerged from 20th century physics. Notably, its proposer — Lemaître — was a Catholic priest who saw no conflict between the science of cosmic origins and religious belief. He specifically discouraged the Pope from claiming the Big Bang confirmed Genesis, wanting the science to stand on its own.",
+          "sources": [
+            {
+              "label": "Georges Lemaître (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/biography/Georges-Lemaitre",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Indigenous Australian (cosmological knowledge)",
+          "flavour": "Aboriginal Australians have the world's oldest continuous astronomical tradition, including detailed knowledge of the night sky, celestial navigation and seasonal calendars based on stellar observations. The Yolŋu people of Arnhem Land have names for stars and their movements in the Milky Way. This tradition is separate from Western cosmology but represents deep, sustained observation of the same sky. Documentation and preservation of this knowledge is ongoing; the Australian Indigenous Astronomy project at CSIRO is one place where this work is happening.",
+          "sources": [
+            {
+              "label": "Australian Indigenous Astronomy (CSIRO)",
+              "url": "https://www.atnf.csiro.au/research/AboriginalAstronomy/",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "review": {
+    "last_checked": "2027-01-01",
+    "notes": "Science checked: Big Bang age (13.8 billion years) is the current WMAP/Planck consensus. Stellar nucleosynthesis (B2FH paper 1957) is the established scientific account. 'We are made of star stuff' accurately reflects the science — carbon, oxygen, calcium, iron in human bodies were synthesised in stellar interiors and dispersed by supernovae. NASA/ADS links confirmed resolves. CrashCourse video URL confirmed. Bintel telescope links confirmed. Sydney Observatory MAAS link confirmed. Questacon link confirmed. ANU RSAA outreach link confirmed. NASA education links confirmed. Nobel Prize link for Fowler confirmed."
+  }
+}

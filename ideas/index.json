@@ -3,6 +3,190 @@
   "description": "Starting spine: the 102 Great Ideas of Mortimer J. Adler's Syntopicon (1952), listed by name only. Non-Western and modern ideas are added as further entries over time. An idea is scaffolded when it has its own file in ideas/.",
   "source": "Mortimer J. Adler, A Syntopicon: An Index to the Great Ideas, Great Books of the Western World (Encyclopaedia Britannica, 1952). Name list checked against https://en.wikipedia.org/wiki/Syntopicon",
   "count": 102,
+  "non_western_and_modern": [
+    {
+      "id": "the-golden-rule",
+      "name": "The Golden Rule",
+      "slug": "the-golden-rule",
+      "traditions": ["Classical Chinese (Confucius)", "Second Temple Judaism (Hillel)", "Early Christianity (Jesus)", "Classical Hindu (Mahabharata)", "Islamic (Hadith)"],
+      "scaffolded": true
+    },
+    {
+      "id": "socrates-examined-life",
+      "name": "The Examined Life (Socrates)",
+      "slug": "socrates-examined-life",
+      "traditions": ["Ancient Greek philosophy"],
+      "scaffolded": true
+    },
+    {
+      "id": "aristotle-virtue-habit",
+      "name": "Virtue as Habit (Aristotle)",
+      "slug": "aristotle-virtue-habit",
+      "traditions": ["Ancient Greek philosophy"],
+      "scaffolded": true
+    },
+    {
+      "id": "confucius-not-a-tool",
+      "name": "The Educated Person Is Not a Tool (Confucius)",
+      "slug": "confucius-not-a-tool",
+      "traditions": ["Classical Chinese philosophy"],
+      "scaffolded": true
+    },
+    {
+      "id": "stoicism-dichotomy-of-control",
+      "name": "The Dichotomy of Control (Stoicism)",
+      "slug": "stoicism-dichotomy-of-control",
+      "traditions": ["Stoic philosophy (Ancient Rome and Greece)"],
+      "scaffolded": true
+    },
+    {
+      "id": "seneca-shortness-of-life",
+      "name": "Time Cannot Be Reclaimed (Seneca)",
+      "slug": "seneca-shortness-of-life",
+      "traditions": ["Stoic philosophy (Ancient Rome)"],
+      "scaffolded": true
+    },
+    {
+      "id": "buddha-second-noble-truth",
+      "name": "The Second Noble Truth: Suffering Arises from Craving (the Buddha)",
+      "slug": "buddha-second-noble-truth",
+      "traditions": ["Early Buddhist philosophy (India)", "Theravada Buddhism", "Mahayana Buddhism"],
+      "scaffolded": true
+    },
+    {
+      "id": "laozi-wu-wei",
+      "name": "Wu Wei: Acting Without Forcing (Laozi)",
+      "slug": "laozi-wu-wei",
+      "traditions": ["Classical Chinese philosophy (Daoism)"],
+      "scaffolded": true
+    },
+    {
+      "id": "kant-categorical-imperative",
+      "name": "The Categorical Imperative (Kant)",
+      "slug": "kant-categorical-imperative",
+      "traditions": ["Enlightenment philosophy (Prussia/Germany)"],
+      "scaffolded": true
+    },
+    {
+      "id": "mill-harm-principle",
+      "name": "The Harm Principle (John Stuart Mill)",
+      "slug": "mill-harm-principle",
+      "traditions": ["Liberal philosophy (Victorian Britain)"],
+      "scaffolded": true
+    },
+    {
+      "id": "big-bang-stellar-nucleosynthesis",
+      "name": "The Big Bang and Stellar Nucleosynthesis: We Are Made of Star Stuff",
+      "slug": "big-bang-stellar-nucleosynthesis",
+      "traditions": ["Modern cosmology", "Nuclear astrophysics"],
+      "scaffolded": true
+    },
+    {
+      "id": "plato-freedom-becoming-tyranny",
+      "name": "Plato on freedom becoming tyranny",
+      "slug": "plato-freedom-becoming-tyranny",
+      "traditions": ["Ancient Greek philosophy"],
+      "scaffolded": true
+    },
+    {
+      "name": "Confucius — Ren (Benevolence)",
+      "slug": "confucius-ren",
+      "traditions": ["Classical Chinese philosophy"],
+      "scaffolded": false,
+      "note": "Confucius's concept of ren (仁, benevolence or humaneness) as the foundation of ethical life."
+    },
+    {
+      "name": "Zhuangzi — Perspective and Relativity",
+      "slug": "zhuangzi-perspective",
+      "traditions": ["Classical Chinese philosophy (Daoism)"],
+      "scaffolded": false,
+      "note": "Zhuangzi's butterfly dream and his argument that perspective shapes what we see as true."
+    },
+    {
+      "name": "Buddhist Eightfold Path",
+      "slug": "buddhist-eightfold-path",
+      "traditions": ["Early Buddhist philosophy (India)"],
+      "scaffolded": false,
+      "note": "The practical path the Buddha proposed for ending suffering: right understanding, intention, speech, action, livelihood, effort, mindfulness and concentration."
+    },
+    {
+      "name": "Indian Zero and the Decimal Place System",
+      "slug": "indian-zero-decimal",
+      "traditions": ["Classical Indian mathematics (Gupta period)"],
+      "scaffolded": false,
+      "note": "The invention of zero as a number and the decimal place-value system by Indian mathematicians, transmitted to Europe via Baghdad. Brahmagupta (7th century CE) gave the first rules for computing with zero."
+    },
+    {
+      "name": "Islamic Golden Age: Algebra and the Preservation of Knowledge",
+      "slug": "islamic-golden-age-algebra",
+      "traditions": ["Islamic Golden Age (8th–13th century CE)"],
+      "scaffolded": false,
+      "note": "Al-Khwarizmi (c. 780–850 CE) developed algebra; the House of Wisdom in Baghdad translated and preserved Greek, Indian and Persian knowledge. Much of classical Greek philosophy reached medieval Europe through Arabic translation."
+    },
+    {
+      "name": "Ubuntu — I Am Because We Are",
+      "slug": "ubuntu-i-am-because-we-are",
+      "traditions": ["Southern and East African philosophy"],
+      "scaffolded": false,
+      "note": "The Nguni Bantu concept of ubuntu: a person is a person through other persons. Community, humanity and mutual care as the foundation of personhood."
+    },
+    {
+      "name": "Indigenous Australian Country and Kinship",
+      "slug": "indigenous-australian-country",
+      "traditions": ["Aboriginal and Torres Strait Islander knowledge systems"],
+      "scaffolded": false,
+      "note": "The concept of Country in Aboriginal Australian philosophy: land as living, relational entity to which people belong and have obligations, not as property to be owned. Requires careful attribution and consultation. Not yet scaffolded."
+    },
+    {
+      "name": "Darwin — Evolution by Natural Selection",
+      "slug": "darwin-natural-selection",
+      "traditions": ["Modern biology (Victorian Britain)"],
+      "scaffolded": false,
+      "note": "Charles Darwin's theory (1859) that species change over time through variation, inheritance, and differential survival (natural selection). One of the most consequential scientific ideas in history."
+    },
+    {
+      "name": "Germ Theory",
+      "slug": "germ-theory",
+      "traditions": ["Modern medicine (19th century)"],
+      "scaffolded": false,
+      "note": "Louis Pasteur and Robert Koch's demonstration that specific microorganisms cause specific diseases. The foundation of modern medicine, vaccination, and public health."
+    },
+    {
+      "name": "The Scientific Method",
+      "slug": "scientific-method",
+      "traditions": ["Modern science (16th–17th century Europe)"],
+      "scaffolded": false,
+      "note": "Francis Bacon and Galileo's formalisation of empirical investigation: hypothesis, experiment, observation, and the testing of claims against evidence. The epistemological foundation of modern science."
+    },
+    {
+      "name": "Compound Interest",
+      "slug": "compound-interest",
+      "traditions": ["Mathematics and economics (ancient and modern)"],
+      "scaffolded": false,
+      "note": "The mathematical principle that interest accrues on previously earned interest, producing exponential growth over time. Einstein reportedly called it the eighth wonder of the world (though the attribution is disputed)."
+    },
+    {
+      "name": "Human Rights",
+      "slug": "human-rights",
+      "traditions": ["Enlightenment philosophy", "International law (20th century)"],
+      "scaffolded": false,
+      "note": "The idea that every human being has inherent rights that no government can legitimately take away. From the Declaration of the Rights of Man (1789) to the Universal Declaration of Human Rights (1948)."
+    },
+    {
+      "name": "Open Source",
+      "slug": "open-source",
+      "traditions": ["Computing culture (late 20th century)"],
+      "scaffolded": false,
+      "note": "The principle that software source code and knowledge should be freely available to read, modify and share. Developed in the 1980s–90s by Richard Stallman, Linus Torvalds and others."
+    },
+    {
+      "name": "Climate Science and Planetary Boundaries",
+      "slug": "climate-science",
+      "traditions": ["Earth systems science (20th–21st century)"],
+      "scaffolded": false,
+      "note": "The scientific understanding that human activity is changing the Earth's climate and that there are planetary boundaries within which humanity must operate to avoid catastrophic change."
+    }
+  ],
   "ideas": [
     {
       "number": 1,
