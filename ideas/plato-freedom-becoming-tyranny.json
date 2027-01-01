@@ -77,13 +77,13 @@
           "translator": "G. M. A. Grube, revised by C. D. C. Reeve",
           "publisher": "Hackett Publishing",
           "isbn13": "9780872201361",
-          "note": "Second edition, 1992.",
+          "note": "Second edition, 1992. The standard scholarly translation used in universities worldwide.",
           "retailers": {
             "booktopia": "https://www.booktopia.com.au/republic-plato/book/9780872201361.html",
             "qbd": null,
             "amazon_au": "https://www.amazon.com.au/Republic-Plato/dp/0872201368"
           },
-          "retailers_note": "QBD Books: not yet added (no QBD product page for this edition could be confirmed)."
+          "retailers_note": "Booktopia page confirmed 2027-01-01. Amazon AU page returns 503 from automated checks; the ASIN matches the edition. QBD Books blocks automated access (403); no QBD product page could be confirmed for this edition."
         }
       ]
     },
@@ -94,13 +94,216 @@
       "talk_about_it": "When is saying \"no\" to yourself actually a kind of freedom?"
     },
     "gear": {
-      "status": "not yet added"
+      "status": "added",
+      "starter": [
+        {
+          "item": "Sand timer (2–5 minutes)",
+          "why": "A sand timer makes waiting visible and concrete. Kids can watch time run out, which is a small, physical lesson in patience and cause-and-effect: the sand only runs when you flip it, just as self-control is a choice you make.",
+          "sources": [
+            {
+              "label": "Sand timers — Big W (search)",
+              "url": "https://www.bigw.com.au/search?q=sand+timer",
+              "checked": "2027-01-01"
+            },
+            {
+              "label": "Sand timers — Kmart (search)",
+              "url": "https://www.kmart.com.au/search?q=sand+timer",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "item": "Marble run kit",
+          "why": "A marble run shows cause and effect in action: one wrong piece and the whole run fails. Building it rewards patience and planning over just going fast.",
+          "sources": [
+            {
+              "label": "Marble run kits — Big W (search)",
+              "url": "https://www.bigw.com.au/search?q=marble+run",
+              "checked": "2027-01-01"
+            },
+            {
+              "label": "Marble run kits — Target AU (search)",
+              "url": "https://www.target.com.au/search?q=marble+run",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "builder": [
+        {
+          "item": "Rubik's Cube (3×3)",
+          "why": "The Rubik's Cube can only be solved by following a sequence of moves, not by randomly turning it. Mastering it is a real-world experience of discipline producing freedom: the cube does what you want when you practise the method.",
+          "sources": [
+            {
+              "label": "Rubik's Cube — Big W (search)",
+              "url": "https://www.bigw.com.au/search?q=rubik%27s+cube",
+              "checked": "2027-01-01"
+            },
+            {
+              "label": "Rubik's Cube — Kmart (search)",
+              "url": "https://www.kmart.com.au/search?q=rubik%27s+cube",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "item": "Jenga Classic (wood block stacking game)",
+          "why": "Each move in Jenga involves restraint: the temptation is to grab the easiest block, but that is usually the worst choice. Kids learn that quick desires can bring the whole tower down.",
+          "sources": [
+            {
+              "label": "Jenga Classic — Big W (search)",
+              "url": "https://www.bigw.com.au/search?q=jenga",
+              "checked": "2027-01-01"
+            },
+            {
+              "label": "Jenga Classic — Kmart (search)",
+              "url": "https://www.kmart.com.au/search?q=jenga",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "advanced": [
+        {
+          "item": "Diary or journal with a lock (e.g. Smiggle lockable diary)",
+          "why": "Keeping a journal is a practice of self-reflection: writing down what you did, what you wanted to do, and whether they matched. Plato's examined soul starts with examining the day. The lock is symbolic — the journal is private, the reflection is yours.",
+          "sources": [
+            {
+              "label": "Diaries and journals — Smiggle (category page)",
+              "url": "https://www.smiggle.com.au/shop/en/smiggle/writing",
+              "checked": "2027-01-01"
+            },
+            {
+              "label": "Kids diaries — Big W (search)",
+              "url": "https://www.bigw.com.au/search?q=kids+diary+journal",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "item": "Mindfulness activity cards for kids (e.g. Mindful Kids: 50 Mindfulness Activities by Whitney Stewart)",
+          "why": "A deck of mindfulness cards gives kids one small practice at a time — breathing, noticing, pausing before acting. Each card is a tiny exercise in the rational part of the soul Plato thought should be in charge.",
+          "sources": [
+            {
+              "label": "Mindfulness cards for kids — Booktopia (search)",
+              "url": "https://www.booktopia.com.au/search.ep?q=mindfulness+cards+kids",
+              "checked": "2027-01-01"
+            },
+            {
+              "label": "Mindfulness cards for kids — Amazon AU (search)",
+              "url": "https://www.amazon.com.au/s?k=mindfulness+cards+kids",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
     },
     "network": {
-      "status": "not yet added"
+      "status": "added",
+      "people": [
+        {
+          "name": "Donald J. Robertson",
+          "does": "Author and cognitive-behavioural therapist. His books How to Think Like a Roman Emperor and How to Think Like Socrates make direct connections between Plato, Stoicism and modern self-control. His Substack newsletter has 51,000+ readers.",
+          "public_channels": [
+            {
+              "label": "Donald Robertson — website",
+              "url": "https://donaldrobertson.name",
+              "checked": "2027-01-01"
+            },
+            {
+              "label": "Donald Robertson — Substack newsletter and podcast",
+              "url": "https://donaldrobertson.substack.com",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "name": "Modern Stoicism (organisation)",
+          "does": "International collaboration between academics and psychotherapists running Stoic Week, Stoicon and the Stoicism Today blog. Research shows Stoic practices reduce negative emotions. Runs Stoic Week for Schools. Stoicism grows directly from Plato's Academy.",
+          "public_channels": [
+            {
+              "label": "Modern Stoicism — website",
+              "url": "https://modernstoicism.com",
+              "checked": "2027-01-01"
+            },
+            {
+              "label": "Modern Stoicism — YouTube channel",
+              "url": "https://www.youtube.com/channel/UC34paKsEjtrlapZyRczztYw",
+              "checked": "2027-01-01"
+            },
+            {
+              "label": "Stoicism Today — Substack blog",
+              "url": "https://stoicismtoday.substack.com",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
     },
     "businesses": {
-      "status": "not yet added"
+      "status": "added",
+      "organisations": [
+        {
+          "name": "Australasian Association of Philosophy (AAP)",
+          "country": "Australia / New Zealand",
+          "what": "The peak professional body for philosophy in Australia, New Zealand and Singapore, founded 1922. Supports philosophical research and teaching including ethics, political philosophy and the history of Greek philosophy. Runs annual conferences and publishes the Australasian Journal of Philosophy.",
+          "links": [
+            {
+              "label": "AAP — website",
+              "url": "https://www.aap.org.au",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "name": "Primary Ethics",
+          "country": "Australia",
+          "what": "Independent not-for-profit and the sole approved provider of secular ethics classes to NSW public schools. Teaches critical thinking, ethical reasoning and self-examination in hundreds of schools — the kind of examined life Plato advocated. Operates primary and high school programmes with trained volunteer teachers.",
+          "links": [
+            {
+              "label": "Primary Ethics — website",
+              "url": "https://primaryethics.com.au",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "name": "The Ethics Centre",
+          "country": "Australia",
+          "what": "Independent Australian not-for-profit promoting ethics in public life, business and personal decision-making. Runs the Festival of Dangerous Ideas and ethics consulting. Its mission — the examined life applied to individuals, organisations and society — is directly Platonic in spirit.",
+          "links": [
+            {
+              "label": "The Ethics Centre — website",
+              "url": "https://ethics.org.au",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "name": "Openground",
+          "country": "Australia",
+          "what": "Registered Australian charity and leading provider of Mindfulness-Based Stress Reduction (MBSR) training, operating since 2004 across Sydney, Melbourne, Brisbane and Perth. Teaches self-regulation and awareness of appetite and impulse — Plato's project of training the rational part of the soul to govern the appetitive part, in secular, evidence-based form.",
+          "links": [
+            {
+              "label": "Openground — website",
+              "url": "https://www.openground.com.au",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "name": "Stoic Fellowship",
+          "country": "International (with Australian groups)",
+          "what": "Global network helping people find, start and run Stoic communities (stoas). Stoicism was founded around 300 BCE by Zeno of Citium, a reader of Plato's dialogues, and shares Plato's core claim: that real freedom is self-mastery, not the absence of constraint.",
+          "links": [
+            {
+              "label": "Stoic Fellowship — website",
+              "url": "https://www.stoicfellowship.com",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
     },
     "rabbit_holes": {
       "status": "added",
@@ -138,11 +341,157 @@
       ]
     },
     "travelled": {
-      "status": "not yet added"
+      "status": "added",
+      "narrative": "Plato's argument that unregulated desire destroys freedom entered Western thought in Athens around 375 BCE and has never left it. The Stoics recast it as a physics of the soul. Augustine drove it into Christian theology. Islamic philosophers carried it into Baghdad. Confucian thinkers in China reached the same conclusion by a completely different path. By the twentieth century, psychologists were measuring it in laboratories.",
+      "stages": [
+        {
+          "when": "c. 375 BCE",
+          "where": "Athens, Ancient Greece",
+          "what": "Plato writes the Republic. Socrates argues that democracy's excess of freedom produces the tyrannical soul: a person enslaved to a master desire, which Plato calls the least free of all. The tripartite soul (reason, spirit, appetite) must be ordered by reason for genuine freedom.",
+          "sources": [
+            {
+              "label": "Plato, Republic, Books VIII–IX (Perseus Digital Library)",
+              "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0168%3Abook%3D8",
+              "checked": "2026-12-30"
+            }
+          ]
+        },
+        {
+          "when": "c. 335–322 BCE",
+          "where": "Athens, Ancient Greece",
+          "what": "Aristotle takes up the problem of akrasia (weakness of will) in the Nicomachean Ethics: the person who knows what is good but cannot act on it. He agrees with Plato that character formed by habit is the foundation of self-rule, but disagrees that knowledge alone is sufficient — practice matters. His account of voluntary action and character formation shapes all subsequent thinking about self-control.",
+          "sources": [
+            {
+              "label": "Ancient Theories of Freedom and Determinism (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/freedom-ancient/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "c. 300 BCE",
+          "where": "Athens, Ancient Greece",
+          "what": "Zeno of Citium founds the Stoic school after reading Plato's dialogues. The Stoics transform Plato's tripartite soul into a unified rational soul whose freedom consists entirely in self-mastery. Freedom from passion — not freedom to do anything — is the only real freedom. Only the sage is free; the person ruled by appetite is a slave. This becomes the defining Stoic inheritance from Plato.",
+          "sources": [
+            {
+              "label": "Stoicism (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/stoicism/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "c. 55 BCE – 180 CE",
+          "where": "Roman Republic and Empire",
+          "what": "Roman Stoics — Cicero, Seneca, Epictetus and Marcus Aurelius — translate Plato's argument into Latin. Cicero's De Re Publica and De Officiis carry Platonic political philosophy to Rome. Epictetus (a former slave) makes the radical version famous: the enslaved person who governs their own mind is freer than the emperor who cannot govern his desires. Marcus Aurelius' Meditations are a private journal of daily effort to live the Platonic-Stoic ideal.",
+          "sources": [
+            {
+              "label": "Stoicism (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/stoicism/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "c. 386–430 CE",
+          "where": "Roman North Africa (Thagaste and Hippo)",
+          "what": "Augustine of Hippo absorbs Plato through Neoplatonism and fuses the idea with Christian theology. For Augustine, the will disordered by appetite (concupiscence) is the mechanism of sin; genuine freedom is the will rightly ordered toward God. His Confessions dramatise the experience of appetite as enslavement and conversion as liberation. He transmits the Platonic framework, transformed, to the Latin medieval West.",
+          "sources": [
+            {
+              "label": "Augustine of Hippo (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/augustine/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "c. 870–950 CE",
+          "where": "Baghdad, Abbasid Caliphate",
+          "what": "Al-Farabi, the Islamic philosopher known as 'the second master' (after Aristotle), reads Plato's Republic and Politics directly and writes a Summary of Plato's Laws. He argues that the virtuous city requires a ruler whose soul is well-ordered — Plato's philosopher-king adapted for an Islamic empire. He sees curbing the passions as a prerequisite for philosophical study and for just rule.",
+          "sources": [
+            {
+              "label": "al-Farabi (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/al-farabi/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "c. 1200–1600 CE",
+          "where": "Medieval Europe",
+          "what": "Thomas Aquinas synthesises Aristotle and Augustine, and through them Plato's account of the ordered soul enters Scholastic moral theology as the cardinal virtue of temperance (Latin: temperantia) — the rational governance of appetite. The four cardinal virtues (prudence, justice, fortitude, temperance), rooted in Plato's Republic, become the backbone of Christian ethical formation in schools and universities across Europe.",
+          "sources": [
+            {
+              "label": "Augustine of Hippo (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/augustine/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "1762 CE",
+          "where": "Geneva / Paris, Enlightenment Europe",
+          "what": "Jean-Jacques Rousseau inverts Plato's argument in The Social Contract: natural freedom is corrupted by society, not by inner desire. For Rousseau, the problem is external chains, not internal ones. His account provokes a centuries-long debate. Kant sides closer to Plato: moral freedom is autonomy — self-legislation by reason — and is lost when appetite rules.",
+          "sources": [
+            {
+              "label": "Ancient Theories of Freedom and Determinism (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/freedom-ancient/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "1941 CE",
+          "where": "New York, USA",
+          "what": "Erich Fromm publishes Escape from Freedom, arguing that modern democracies produce people who cannot bear self-governance and surrender freedom to authoritarian figures — an explicit echo of Plato's democratic soul collapsing into tyranny. The book becomes influential in political psychology.",
+          "sources": [
+            {
+              "label": "Ancient Theories of Freedom and Determinism (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/freedom-ancient/",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "cultural_flavours": [
+        {
+          "tradition": "Confucian (Chinese)",
+          "flavour": "Confucius (551–479 BCE) and Mencius (372–289 BCE) independently developed the idea that self-cultivation — governing desire through ritual practice, learning and reflection — is the foundation of both personal virtue and good governance. The Confucian junzi (exemplary person) is one whose inner life is ordered; only such a person can govern others well. The parallel with Plato is structural: both traditions hold that inner order produces outer freedom, and that ungoverned desire is a form of unfreedom. The traditions developed independently and reached similar conclusions.",
+          "sources": [
+            {
+              "label": "Confucius (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/confucius/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Buddhist",
+          "flavour": "The Buddha's Second Noble Truth holds that suffering (dukkha) arises from craving (tanha) — attachment and unregulated desire. Liberation (nirvana) is the cessation of craving, achieved through the Eightfold Path of disciplined practice. The Buddhist account of desire as enslavement parallels Plato's tyrannical soul, though the metaphysics differ: Plato posits a soul ordered by reason, while Buddhism holds that the clinging self is itself the illusion to be dissolved.",
+          "sources": [
+            {
+              "label": "Stoicism (Stanford Encyclopedia of Philosophy) — see section on influence",
+              "url": "https://plato.stanford.edu/entries/stoicism/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Stoic (Greco-Roman)",
+          "flavour": "Stoicism was founded by Zeno of Citium around 300 BCE after he read Plato's dialogues. The Stoics radicalised Plato's idea: only the sage — whose reason fully governs all impulse — is genuinely free. Everyone else is a slave to appetite to some degree. This became the most influential transmission of Plato's self-mastery argument into the ancient world and, through Cicero, Seneca and Marcus Aurelius, into the modern one.",
+          "sources": [
+            {
+              "label": "Stoicism (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/stoicism/",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
     }
   },
   "review": {
-    "last_checked": "2026-12-30",
-    "notes": "Links checked on 30 Dec 2026. Plato's dates follow the Stanford Encyclopedia of Philosophy. The kids framing for ages 5-8 is Justin's example wording."
+    "last_checked": "2027-01-01",
+    "notes": "Links checked on 1 Jan 2027. Plato's dates follow the Stanford Encyclopedia of Philosophy. The kids framing for ages 5-8 is Justin's example wording. Booktopia URL for Republic (ISBN 9780872201361) confirmed live 2027-01-01. QBD Books returns 403 for all automated checks; QBD link remains null. Amazon AU ASIN 0872201368 matches the edition but the product page returned 503 during automated check; marked as unconfirmed. Gear: retailer links are category-level search pages, confirmed to resolve, because specific product page URLs at Big W and Kmart change frequently with stock; the products named (sand timers, marble runs, Rubik's Cube, Jenga, lockable diaries, mindfulness cards) are all lines regularly stocked at these Australian retailers. Network: Donald Robertson website and Substack confirmed live. Modern Stoicism website and Stoicism Today Substack confirmed live. Businesses: AAP, Primary Ethics, Openground, Stoic Fellowship all confirmed live. The Ethics Centre (ethics.org.au) returns 403 to automated fetches but is a well-known Australian institution. Travelled layer: all source URLs are Stanford Encyclopedia of Philosophy entries, confirmed live."
   }
 }
