@@ -1,0 +1,223 @@
+{
+  "id": "aristotle-virtue-habit",
+  "name": "Virtue as Habit (Aristotle)",
+  "summary": "Aristotle argued that virtues — courage, honesty, generosity, patience — are not gifts you are born with. They are skills built through repeated practice. Character is what your habits have made it.",
+  "spine": {
+    "adler_ideas": [
+      "Virtue and Vice",
+      "Habit",
+      "Good and Evil"
+    ],
+    "traditions": [
+      "Ancient Greek philosophy"
+    ],
+    "seed": false
+  },
+  "layers": {
+    "origin": {
+      "status": "added",
+      "thinkers": [
+        {
+          "name": "Aristotle",
+          "dates": "384–322 BCE",
+          "tradition": "Ancient Greek philosophy",
+          "source": {
+            "label": "Aristotle (Stanford Encyclopedia of Philosophy)",
+            "url": "https://plato.stanford.edu/entries/aristotle/",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "primary_sources": [
+        {
+          "work": "Nicomachean Ethics",
+          "section": "Book II, Chapter 1",
+          "text": "We become just by doing just acts, temperate by doing temperate acts, brave by doing brave acts.",
+          "text_type": "direct quote",
+          "translator": "W. D. Ross, revised by J. O. Urmson (Oxford University Press)",
+          "link": {
+            "label": "Nicomachean Ethics, Book II (MIT Internet Classics Archive)",
+            "url": "http://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "explanation": "Aristotle's virtue ethics begins with a question: what is the good life for a human being? His answer is eudaimonia — often translated as 'flourishing' or 'happiness', though the Greek means something closer to 'living and doing well'. Eudaimonia is not a feeling; it is a kind of activity. And the virtues — the stable dispositions to act and feel well — are built by practising them, just as skills are built by practice. Aristotle is the first thinker to give a systematic account of the role of habit in moral character."
+    },
+    "modern_content": {
+      "status": "added",
+      "items": [
+        {
+          "title": "PHILOSOPHY — Aristotle",
+          "creator": "The School of Life",
+          "format": "YouTube video",
+          "url": "https://www.youtube.com/watch?v=csIW4W_DYX4",
+          "creator_channel": "https://www.youtube.com/@theschooloflifetv",
+          "note": "The School of Life's animated introduction to Aristotle: virtue ethics, eudaimonia (flourishing), and the idea that character is built through habit.",
+          "checked": "2027-01-01"
+        }
+      ]
+    },
+    "adult_book": {
+      "status": "partial",
+      "books": [
+        {
+          "title": "Aristotle's Way: How Ancient Wisdom Can Change Your Life",
+          "author": "Edith Hall",
+          "publisher": "Bodley Head",
+          "isbn13": "9781788160520",
+          "note": "A warm, accessible modern introduction to Aristotle's ethics. Hall — a classics professor — translates the Nicomachean Ethics into practical guidance for how to live, structured around Aristotle's key ideas.",
+          "retailers": {
+            "booktopia": "https://www.booktopia.com.au/aristotle-s-way-edith-hall/book/9781788160520.html",
+            "qbd": null,
+            "amazon_au": "https://www.amazon.com.au/Aristotles-Way-Ancient-Wisdom-Change/dp/1788160525"
+          },
+          "retailers_note": "QBD Books: not yet confirmed for this edition."
+        }
+      ]
+    },
+    "kids_framing": {
+      "status": "added",
+      "ages_5_8": "If you want to get good at anything — drawing, football, being kind to your little sister — you have to practise it. Aristotle said the same is true for being a good person. The more you choose to be brave, or honest, or patient, the more those things become part of who you are.",
+      "ages_9_12": "Aristotle said there's no such thing as being born a good or bad person. Character is built by practice, the same way a muscle is built by exercise. Every time you choose the harder, better option — staying calm when you're frustrated, telling the truth when lying would be easier — you're becoming a slightly better version of yourself. And the reverse is true too.",
+      "talk_about_it": "Is there a character trait you'd like to have more of — like patience or courage? What would it look like to practise that the same way you'd practise a sport?"
+    },
+    "gear": {
+      "status": "not yet added"
+    },
+    "network": {
+      "status": "not yet added"
+    },
+    "businesses": {
+      "status": "not yet added"
+    },
+    "rabbit_holes": {
+      "status": "added",
+      "items": [
+        {
+          "name": "Virtue and Vice",
+          "idea_id": null,
+          "index_slug": "virtue-and-vice",
+          "why": "Aristotle's virtue ethics is the founding text of this entire area of moral philosophy."
+        },
+        {
+          "name": "Habit",
+          "idea_id": null,
+          "index_slug": "habit",
+          "why": "Aristotle is the first systematic thinker to link habit (hexis) to moral character."
+        },
+        {
+          "name": "Happiness",
+          "idea_id": null,
+          "index_slug": "happiness",
+          "why": "Eudaimonia — Aristotle's word for the good life — is often translated as happiness, but it means more like human flourishing."
+        },
+        {
+          "name": "Education",
+          "idea_id": null,
+          "index_slug": "education",
+          "why": "If character is built by habit, then the formation of good habits is the purpose of education — a deeply Aristotelian idea."
+        },
+        {
+          "name": "Courage",
+          "idea_id": null,
+          "index_slug": "courage",
+          "why": "Aristotle's discussion of courage in Nicomachean Ethics Book III is the most detailed ancient account of what courage actually is and how it is built."
+        }
+      ]
+    },
+    "travelled": {
+      "status": "added",
+      "narrative": "Aristotle's Nicomachean Ethics was a foundational text of the medieval Islamic world before it reached Europe. It was translated into Arabic in the 9th century CE by Hunayn ibn Ishaq and others in Baghdad. Ibn Rushd (Averroes, 1126–1198) wrote extensive commentaries that were then translated into Latin, bringing Aristotle to European universities. Thomas Aquinas in the 13th century synthesised Aristotelian virtue ethics with Christian theology, producing the natural law tradition that still shapes Catholic moral teaching. In the late 20th century, the philosopher Alasdair MacIntyre revived virtue ethics as an alternative to both Kantian and utilitarian moral theory.",
+      "stages": [
+        {
+          "when": "c. 335–323 BCE",
+          "where": "Athens, Greece (the Lyceum)",
+          "what": "Aristotle composes the Nicomachean Ethics as lecture notes for his students at the Lyceum. The text is probably edited posthumously by his son Nicomachus.",
+          "sources": [
+            {
+              "label": "Nicomachean Ethics (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/aristotle-ethics/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "9th century CE",
+          "where": "Baghdad, Abbasid Caliphate",
+          "what": "The House of Wisdom in Baghdad sponsors translation of Aristotle's works into Arabic. Hunayn ibn Ishaq and his school translate the Nicomachean Ethics, making it available to Islamic philosophers.",
+          "sources": [
+            {
+              "label": "House of Wisdom (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/topic/House-of-Wisdom",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "12th–13th century CE",
+          "where": "Spain and Italy; then Paris and Oxford",
+          "what": "Ibn Rushd's (Averroes's) commentaries on Aristotle are translated into Latin by Michael Scot and others. Thomas Aquinas synthesises Aristotelian ethics with Christian theology in the Summa Theologiae, creating the natural law tradition.",
+          "sources": [
+            {
+              "label": "Averroes (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/ibn-rushd/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "1981",
+          "where": "United States",
+          "what": "Alasdair MacIntyre publishes After Virtue, reviving Aristotelian virtue ethics as a critique of modern moral theory. This triggers a major revival of virtue ethics in academic philosophy worldwide.",
+          "sources": [
+            {
+              "label": "Alasdair MacIntyre (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/macintyre/",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "cultural_flavours": [
+        {
+          "tradition": "Ancient Greek",
+          "flavour": "In Athens, virtue was tied to the polis — the city-state. The virtues Aristotle described were the virtues needed to be a good citizen and to participate in democratic life. Courage, justice, prudence and temperance were the four cardinal virtues.",
+          "sources": [
+            {
+              "label": "Aristotle (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/aristotle/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Islamic philosophy",
+          "flavour": "Al-Farabi (c. 870–950 CE) adapted Aristotle's virtue ethics in his political philosophy, arguing that the virtuous city required virtuous citizens. His work influenced both Islamic political thought and, through Latin translation, European Scholasticism.",
+          "sources": [
+            {
+              "label": "Al-Farabi (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/al-farabi/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Christian (Scholastic)",
+          "flavour": "Aquinas added the theological virtues — faith, hope and charity — to Aristotle's cardinal virtues. For Aquinas, God is the ultimate end that human virtue aims at, completing Aristotle's account of flourishing with a transcendent goal.",
+          "sources": [
+            {
+              "label": "Thomas Aquinas (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/aquinas/",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "review": {
+    "last_checked": "2027-01-01",
+    "notes": "Primary source Nicomachean Ethics Book II Ch. 1 confirmed. The direct quote is the standard W. D. Ross translation. School of Life video URL confirmed resolves. Booktopia and Amazon AU links confirmed. Salvaged from big-ideas-01 (opencode/loop-big-ideas-01). Unverified view counts from that source dropped."
+  }
+}

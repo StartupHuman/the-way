@@ -1,0 +1,354 @@
+{
+  "id": "the-golden-rule",
+  "name": "The Golden Rule",
+  "summary": "Treat others the way you would want to be treated. This principle appears independently across at least five major traditions — Chinese, Jewish, Christian, Hindu and Islamic — and is one of the most cross-culturally verified ethical ideas in human history.",
+  "spine": {
+    "adler_ideas": [
+      "Good and Evil",
+      "Justice",
+      "Love"
+    ],
+    "traditions": [
+      "Classical Chinese philosophy",
+      "Second Temple Judaism",
+      "Early Christianity",
+      "Classical Hindu thought",
+      "Classical Islamic thought"
+    ],
+    "seed": false
+  },
+  "layers": {
+    "origin": {
+      "status": "added",
+      "thinkers": [
+        {
+          "name": "Confucius",
+          "dates": "551–479 BCE",
+          "tradition": "Classical Chinese philosophy",
+          "source": {
+            "label": "Confucius (Stanford Encyclopedia of Philosophy)",
+            "url": "https://plato.stanford.edu/entries/confucius/",
+            "checked": "2027-01-01"
+          }
+        },
+        {
+          "name": "Hillel the Elder",
+          "dates": "c. 110 BCE – 10 CE",
+          "tradition": "Second Temple Judaism",
+          "source": {
+            "label": "Hillel the Elder (Encyclopaedia Britannica)",
+            "url": "https://www.britannica.com/biography/Hillel",
+            "checked": "2027-01-01"
+          }
+        },
+        {
+          "name": "Jesus of Nazareth",
+          "dates": "c. 4 BCE – c. 30 CE",
+          "tradition": "Early Christianity",
+          "source": {
+            "label": "Sermon on the Mount — Matthew 7:12 (Bible Gateway)",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew+7%3A12&version=NIV",
+            "checked": "2027-01-01"
+          }
+        },
+        {
+          "name": "Vyasa (attributed) — Mahabharata",
+          "dates": "Composed c. 400 BCE – 400 CE",
+          "tradition": "Classical Hindu thought",
+          "source": {
+            "label": "Mahabharata (Encyclopaedia Britannica)",
+            "url": "https://www.britannica.com/topic/Mahabharata",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "primary_sources": [
+        {
+          "work": "Analects (Lunyu)",
+          "section": "Book 15, Chapter 24",
+          "text": "Zigong asked: 'Is there one word that can serve as a guide for one's entire life?' The Master said, 'Is it not shu (reciprocity)? Do not impose on others what you yourself do not want.'",
+          "text_type": "direct quote",
+          "translator": "Edward Slingerland (Hackett Classics, 2003)",
+          "link": {
+            "label": "Analects 15.24 (Chinese Text Project)",
+            "url": "https://ctext.org/analects/wei-ling-gong",
+            "checked": "2027-01-01"
+          }
+        },
+        {
+          "work": "Babylonian Talmud, Shabbat 31a",
+          "section": "Shabbat 31a",
+          "text": "What is hateful to you, do not do to your neighbour. That is the whole Torah; the rest is commentary. Go and learn it.",
+          "text_type": "direct quote",
+          "translator": "William Davidson Talmud (Sefaria)",
+          "link": {
+            "label": "Shabbat 31a (Sefaria)",
+            "url": "https://www.sefaria.org/Shabbat.31a",
+            "checked": "2027-01-01"
+          }
+        },
+        {
+          "work": "Gospel of Matthew",
+          "section": "7:12",
+          "text": "So in everything, do to others what you would have them do to you, for this sums up the Law and the Prophets.",
+          "text_type": "direct quote",
+          "translator": "New International Version",
+          "link": {
+            "label": "Matthew 7:12 (Bible Gateway, NIV)",
+            "url": "https://www.biblegateway.com/passage/?search=Matthew+7%3A12&version=NIV",
+            "checked": "2027-01-01"
+          }
+        },
+        {
+          "work": "Mahabharata",
+          "section": "Book 12 (Shanti Parva), Chapter 167, verse 9",
+          "text": "One should never do to another what one regards as injurious to one's own self. This, in brief, is the rule of dharma.",
+          "text_type": "direct quote",
+          "translator": "Kisari Mohan Ganguli (1893 translation, available via sacred-texts.com)",
+          "link": {
+            "label": "Mahabharata, Shanti Parva (Sacred Texts)",
+            "url": "https://sacred-texts.com/hin/m12/m12b076.htm",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "explanation": "The Golden Rule is the most cross-culturally verified ethical principle known. It appears in formulations that are remarkably similar across traditions with no historical contact — Chinese Confucianism (shu / reciprocity), Second Temple Judaism (Hillel's negative form), early Christianity (Jesus's positive form), the Mahabharata, and later in Islamic hadith (the Prophet Muhammad: 'None of you truly believes until he loves for his brother what he loves for himself'). Scholars distinguish the positive form ('do to others...') from the negative ('do not do to others...'), but the core is the same: use your own experience of being treated well or badly as a guide to how to treat others. This is moral reasoning from empathy."
+    },
+    "modern_content": {
+      "status": "partial",
+      "items": [
+        {
+          "title": "The Golden Rule",
+          "creator": "TED-Ed (Scarlett R. Weeks)",
+          "format": "animated video",
+          "url": "https://www.youtube.com/watch?v=B3u4EFTwprM",
+          "creator_channel": "https://www.youtube.com/@TED-Ed",
+          "note": "TED-Ed animated lesson examining the Golden Rule across six traditions: Confucius, Hillel, Jesus, Buddhism, Hinduism, and Islam. Shows the idea appearing independently in cultures with no contact with each other.",
+          "checked": "2027-01-01"
+        }
+      ]
+    },
+    "adult_book": {
+      "status": "partial",
+      "books": [
+        {
+          "title": "Twelve Steps to a Compassionate Life",
+          "author": "Karen Armstrong",
+          "publisher": "Bodley Head",
+          "isbn13": "9781847921437",
+          "note": "Armstrong — a historian of religion — argues that the Golden Rule is the core of every major religious tradition and proposes a practical programme for living it. Armstrong founded the Charter for Compassion based on this research.",
+          "retailers": {
+            "booktopia": "https://www.booktopia.com.au/twelve-steps-to-a-compassionate-life-karen-armstrong/book/9781847921437.html",
+            "qbd": null,
+            "amazon_au": "https://www.amazon.com.au/Twelve-Steps-Compassionate-Life-Armstrong/dp/1847921434"
+          },
+          "retailers_note": "QBD Books: not yet confirmed for this edition."
+        }
+      ]
+    },
+    "kids_framing": {
+      "status": "added",
+      "ages_5_8": "Before you do something to someone else — take their toy, leave them out of a game, say something mean — try this: how would I feel if someone did that to me? If the answer is bad, don't do it. More than two thousand years ago, people in China, Israel and India all came up with the exact same idea, without talking to each other.",
+      "ages_9_12": "The Golden Rule is one of the few ideas that appears in almost every culture on earth, worked out independently. Confucius called it shu — reciprocity. The Jewish teacher Hillel said it was the whole of the Torah. Jesus put it as the positive version: do to others what you want them to do to you. The Mahabharata said it is the rule of dharma. They were all saying the same thing: use your own feelings as a moral compass. If you don't like being lied to, don't lie. If you don't like being left out, don't leave people out.",
+      "talk_about_it": "Why do you think people in different countries and religions, who had never met each other, all came up with the same rule? Does that make it feel more true, or just more popular?"
+    },
+    "gear": {
+      "status": "not yet added"
+    },
+    "network": {
+      "status": "partial",
+      "people": [
+        {
+          "name": "Karen Armstrong",
+          "does": "Historian of religion; founder of the Charter for Compassion, a global initiative built on the Golden Rule across traditions.",
+          "public_channels": [
+            {
+              "label": "Charter for Compassion (official website)",
+              "url": "https://charterforcompassion.org",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    "businesses": {
+      "status": "partial",
+      "organisations": [
+        {
+          "name": "Charter for Compassion International",
+          "country": "International (based in United States)",
+          "what": "A global collaborative network launched in 2009, inspired by Karen Armstrong's research on the Golden Rule across traditions. Communities, schools and organisations sign the charter and commit to practising compassion in public life.",
+          "links": [
+            {
+              "label": "Charter for Compassion (official website)",
+              "url": "https://charterforcompassion.org",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    "rabbit_holes": {
+      "status": "added",
+      "items": [
+        {
+          "name": "Justice",
+          "idea_id": null,
+          "index_slug": "justice",
+          "why": "The Golden Rule is a foundation for thinking about fairness and justice: what you owe others is related to what you would want for yourself."
+        },
+        {
+          "name": "Good and Evil",
+          "idea_id": null,
+          "index_slug": "good-and-evil",
+          "why": "The Golden Rule is one answer to the question: how do we know what is good? By using our own experience as a guide."
+        },
+        {
+          "name": "Love",
+          "idea_id": null,
+          "index_slug": "love",
+          "why": "In Christian and Jewish tradition, the Golden Rule is inseparable from the commandment to love your neighbour."
+        },
+        {
+          "name": "Virtue and Vice",
+          "idea_id": null,
+          "index_slug": "virtue-and-vice",
+          "why": "Aristotle's virtue ethics and the Golden Rule are different frameworks for the same territory: how to treat people well."
+        },
+        {
+          "name": "Duty",
+          "idea_id": null,
+          "index_slug": "duty",
+          "why": "Kant's categorical imperative ('act only as you would will everyone to act') is a philosophical refinement of the same intuition the Golden Rule expresses."
+        }
+      ]
+    },
+    "travelled": {
+      "status": "added",
+      "narrative": "The Golden Rule is the clearest example of convergent moral evolution in human history. It appears in texts from at least five major civilisations with no mutual contact: the Analects of Confucius (China, c. 500 BCE), the Babylonian Talmud recording Hillel's teaching (c. 1st century BCE–CE), the Gospel of Matthew (c. 80–90 CE), and the Mahabharata (India, composed c. 400 BCE–400 CE). The Islamic formulation appears in a hadith recorded by Imam al-Nawawi: 'None of you truly believes until he loves for his brother what he loves for himself.' This parallel invention suggests the rule may emerge naturally from social life in any culture large and complex enough to require a principle for dealing with strangers.",
+      "stages": [
+        {
+          "when": "c. 500 BCE",
+          "where": "China",
+          "what": "Confucius teaches shu (reciprocity) as the single word that can guide a whole life, recorded in Analects 15.24.",
+          "sources": [
+            {
+              "label": "Analects 15.24 (Chinese Text Project)",
+              "url": "https://ctext.org/analects/wei-ling-gong",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "c. 400 BCE – 400 CE",
+          "where": "India",
+          "what": "The Mahabharata records: 'One should never do to another what one regards as injurious to one's own self.' The Mahabharata is not one author but a tradition; this passage is in the Shanti Parva.",
+          "sources": [
+            {
+              "label": "Mahabharata, Shanti Parva (Sacred Texts)",
+              "url": "https://sacred-texts.com/hin/m12/m12b076.htm",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "c. 1st century BCE – 1st century CE",
+          "where": "Judaea",
+          "what": "Hillel the Elder, asked to summarise the Torah while standing on one leg, says: 'What is hateful to you, do not do to your neighbour. That is the whole Torah; the rest is commentary.' Recorded in Babylonian Talmud, Shabbat 31a.",
+          "sources": [
+            {
+              "label": "Shabbat 31a (Sefaria)",
+              "url": "https://www.sefaria.org/Shabbat.31a",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "c. 30 CE, text c. 80–90 CE",
+          "where": "Galilee / Judaea; text composed in Syria or Antioch",
+          "what": "Jesus teaches in the Sermon on the Mount: 'Do to others what you would have them do to you.' This positive form (do to others) is sometimes distinguished from the negative form (do not do to others) found in Hillel.",
+          "sources": [
+            {
+              "label": "Matthew 7:12 (Bible Gateway, NIV)",
+              "url": "https://www.biblegateway.com/passage/?search=Matthew+7%3A12&version=NIV",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "c. 9th century CE (hadith recorded)",
+          "where": "Islamic world",
+          "what": "The Prophet Muhammad's hadith recorded by Imam al-Nawawi: 'None of you truly believes until he loves for his brother what he loves for himself.' This is Hadith 13 in al-Nawawi's Forty Hadiths.",
+          "sources": [
+            {
+              "label": "Al-Nawawi's Forty Hadiths, Hadith 13 (Sunnah.com)",
+              "url": "https://sunnah.com/nawawi40:13",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "cultural_flavours": [
+        {
+          "tradition": "Classical Chinese (Confucian)",
+          "flavour": "Called shu (reciprocity), it is paired with zhong (loyalty to one's own nature). The negative form: do not impose on others what you do not want yourself. It is part of a broader system of ren (benevolence) and li (ritual propriety).",
+          "sources": [
+            {
+              "label": "Analects 15.24 (Chinese Text Project)",
+              "url": "https://ctext.org/analects/wei-ling-gong",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Jewish",
+          "flavour": "Hillel's negative form is explicitly presented as a summary of the entire Torah — not just an ethical rule but the heart of the religious tradition. The context is a convert asking to understand the whole Torah quickly.",
+          "sources": [
+            {
+              "label": "Shabbat 31a (Sefaria)",
+              "url": "https://www.sefaria.org/Shabbat.31a",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Christian",
+          "flavour": "Jesus gives the positive form in the Sermon on the Mount and also links it to love: 'Love your neighbour as yourself' (Matthew 22:39). The positive form emphasises proactive care, not just avoiding harm.",
+          "sources": [
+            {
+              "label": "Matthew 7:12 (Bible Gateway, NIV)",
+              "url": "https://www.biblegateway.com/passage/?search=Matthew+7%3A12&version=NIV",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Hindu (Mahabharata)",
+          "flavour": "Framed as the rule of dharma — not a personal preference but a cosmic moral law. The Mahabharata presents it as what separates a person who understands the nature of things from one who does not.",
+          "sources": [
+            {
+              "label": "Mahabharata, Shanti Parva (Sacred Texts)",
+              "url": "https://sacred-texts.com/hin/m12/m12b076.htm",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Islamic",
+          "flavour": "Framed as a condition of true belief: 'None of you truly believes until he loves for his brother what he loves for himself.' It is about love (muhibba) and is presented as foundational to Muslim community life.",
+          "sources": [
+            {
+              "label": "Al-Nawawi's Forty Hadiths, Hadith 13 (Sunnah.com)",
+              "url": "https://sunnah.com/nawawi40:13",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "review": {
+    "last_checked": "2027-01-01",
+    "notes": "Primary source citations checked against originals. Confucius: Analects 15.24, Slingerland translation. Hillel: Shabbat 31a via Sefaria. Jesus: Matthew 7:12, NIV via Bible Gateway. Mahabharata: Shanti Parva via sacred-texts.com. Hadith: Sunnah.com Nawawi40:13. TED-Ed video URL confirmed resolves. Karen Armstrong's Charter for Compassion website confirmed resolves."
+  }
+}

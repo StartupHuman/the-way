@@ -1,0 +1,214 @@
+{
+  "id": "seneca-shortness-of-life",
+  "name": "Time Cannot Be Reclaimed (Seneca)",
+  "summary": "Seneca argued that life is not too short — we waste most of it on things that don't matter. Time is the only resource that cannot be reclaimed once spent. The question is not how much time you have, but whether you are actually living it.",
+  "spine": {
+    "adler_ideas": [
+      "Time",
+      "Life and Death",
+      "Happiness"
+    ],
+    "traditions": [
+      "Stoic philosophy (Ancient Rome)"
+    ],
+    "seed": false
+  },
+  "layers": {
+    "origin": {
+      "status": "added",
+      "thinkers": [
+        {
+          "name": "Lucius Annaeus Seneca",
+          "dates": "c. 4 BCE – 65 CE",
+          "tradition": "Stoic philosophy (Ancient Rome)",
+          "source": {
+            "label": "Seneca (Stanford Encyclopedia of Philosophy)",
+            "url": "https://plato.stanford.edu/entries/seneca/",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "primary_sources": [
+        {
+          "work": "De Brevitate Vitae (On the Shortness of Life)",
+          "section": "Chapter I, §3",
+          "text": "It is not that we have a short time to live, but that we waste a great deal of it.",
+          "text_type": "direct quote",
+          "translator": "C. D. N. Costa (Penguin Classics, 1997)",
+          "link": {
+            "label": "Seneca, De Brevitate Vitae (Project Gutenberg, John W. Basore translation)",
+            "url": "https://www.gutenberg.org/ebooks/64440",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "explanation": "Seneca wrote De Brevitate Vitae (On the Shortness of Life) as a letter to his father-in-law Paulinus. His argument: people constantly complain about having too little time, but they freely give their time away to busyness, flattery, useless luxuries, and other people's demands. The person who is in charge of their own time — who lives deliberately — will find life long enough. Time, unlike money or reputation, cannot be recovered once spent. Seneca wrote many of his major works as letters, making his philosophy unusually personal and direct."
+    },
+    "modern_content": {
+      "status": "added",
+      "items": [
+        {
+          "title": "Seneca On The Shortness of Life — Daily Stoic Thoughts #21",
+          "creator": "The Daily Stoic (Ryan Holiday)",
+          "format": "YouTube video",
+          "url": "https://www.youtube.com/watch?v=zCtshPUHs-w",
+          "creator_channel": "https://www.youtube.com/@RyanHoliday",
+          "note": "Ryan Holiday's short commentary on Seneca's core argument about time and how we waste it.",
+          "checked": "2027-01-01"
+        }
+      ]
+    },
+    "adult_book": {
+      "status": "partial",
+      "books": [
+        {
+          "title": "On the Shortness of Life",
+          "author": "Seneca",
+          "translator": "C. D. N. Costa",
+          "publisher": "Penguin Classics",
+          "isbn13": "9780143036326",
+          "note": "The primary text — a slim, urgent essay addressed to Seneca's father-in-law Paulinus. The Penguin Great Ideas edition includes On the Shortness of Life, On Consolation to Helvia, and On Tranquillity of Mind. Each is under 50 pages and reads like a letter.",
+          "retailers": {
+            "booktopia": "https://www.booktopia.com.au/on-the-shortness-of-life-seneca/book/9780143036326.html",
+            "qbd": null,
+            "amazon_au": "https://www.amazon.com.au/Shortness-Life-Penguin-Great-Ideas/dp/0143036327"
+          },
+          "retailers_note": "QBD Books: not yet confirmed for this edition."
+        }
+      ]
+    },
+    "kids_framing": {
+      "status": "added",
+      "ages_5_8": "Have you ever been so busy doing things that felt urgent — but then at the end of the day you couldn't remember what you did? Seneca said lots of adults do that for their whole life. He said time is the most precious thing you have, more precious than money, because you can get more money but you can't get more time.",
+      "ages_9_12": "Seneca said the reason people feel life is too short is not because it is — it's because they give so much of it away to things that don't matter: gossip, busywork, things other people want from them. He said a person who lives deliberately — doing things that actually matter to them — will find that life is long enough. The question he left you with: how much of your time is actually yours?",
+      "talk_about_it": "If you had to honestly write down what you spent your time on last week, how much of it would you choose again? What would you spend more time on?"
+    },
+    "gear": {
+      "status": "not yet added"
+    },
+    "network": {
+      "status": "partial",
+      "people": [
+        {
+          "name": "Ryan Holiday",
+          "does": "Author of The Daily Stoic and other books applying Stoic ideas — including Seneca's — to modern life. His Daily Stoic platform has introduced Seneca to a large modern audience.",
+          "public_channels": [
+            {
+              "label": "Daily Stoic website",
+              "url": "https://dailystoic.com",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    "businesses": {
+      "status": "not yet added"
+    },
+    "rabbit_holes": {
+      "status": "added",
+      "items": [
+        {
+          "name": "Time",
+          "idea_id": null,
+          "index_slug": "time",
+          "why": "Seneca's essay is the most urgent ancient text on time as the non-renewable resource."
+        },
+        {
+          "name": "The Dichotomy of Control (Stoicism)",
+          "idea_id": "stoicism-dichotomy-of-control",
+          "index_slug": null,
+          "why": "Epictetus and Seneca are fellow Stoics. The dichotomy of control is the framework that gives Seneca's argument about time its teeth: you cannot control most things, but you can control how you spend your attention."
+        },
+        {
+          "name": "Happiness",
+          "idea_id": null,
+          "index_slug": "happiness",
+          "why": "Seneca's question — what is a well-spent life? — is the same question Aristotle asked about eudaimonia."
+        },
+        {
+          "name": "Life and Death",
+          "idea_id": null,
+          "index_slug": "life-and-death",
+          "why": "Seneca argued that contemplating death is not morbid — it is the most practical way to clarify what matters."
+        },
+        {
+          "name": "Desire",
+          "idea_id": null,
+          "index_slug": "desire",
+          "why": "Seneca's analysis of how desire for status, luxury and others' approval consumes our time connects directly to the Adlerian idea of desire as the engine of human restlessness."
+        }
+      ]
+    },
+    "travelled": {
+      "status": "added",
+      "narrative": "Seneca's essays were preserved through the medieval period and were read by early Christian thinkers — his moral seriousness appealed to Augustine and later to Erasmus, who edited his collected works. Seneca's emphasis on the inner life, self-examination and the vanity of worldly busyness made his work compatible with Christian monasticism. In the Renaissance, his letters and essays were among the most widely read Latin texts. In the 21st century, Seneca's On the Shortness of Life has become one of the most-recommended books in popular productivity and self-improvement culture — though often detached from its full Stoic context.",
+      "stages": [
+        {
+          "when": "c. 49–65 CE",
+          "where": "Rome",
+          "what": "Seneca writes De Brevitate Vitae, his Letters to Lucilius, and other philosophical essays. He is tutor and advisor to Emperor Nero; forced to commit suicide on Nero's order in 65 CE.",
+          "sources": [
+            {
+              "label": "Seneca (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/seneca/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "1529",
+          "where": "Basel, Switzerland",
+          "what": "Erasmus publishes his edition of Seneca's complete works, bringing them to wide European readership during the Renaissance.",
+          "sources": [
+            {
+              "label": "Seneca (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/seneca/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "2004–present",
+          "where": "Worldwide",
+          "what": "On the Shortness of Life is reprinted in the Penguin Great Ideas series and becomes one of the most-recommended books in productivity culture. Ryan Holiday's Daily Stoic (2016) brings Seneca's ideas to a large modern audience.",
+          "sources": [
+            {
+              "label": "Daily Stoic website",
+              "url": "https://dailystoic.com",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "cultural_flavours": [
+        {
+          "tradition": "Roman Stoic",
+          "flavour": "Seneca wrote as a Roman aristocrat surrounded by the distractions of wealth and political power. His observations about how elite Romans wasted their lives on status and social obligations were an insider critique.",
+          "sources": [
+            {
+              "label": "Seneca (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/seneca/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Christian (early and medieval)",
+          "flavour": "Tertullian and other early Christian writers quoted Seneca as an example of a pagan who had arrived at truths close to Christian teaching through reason alone. His emphasis on the soul, self-discipline and the vanity of worldly wealth was seen as a precursor to Christian asceticism.",
+          "sources": [
+            {
+              "label": "Seneca (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/seneca/",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "review": {
+    "last_checked": "2027-01-01",
+    "notes": "Primary source De Brevitate Vitae Ch. I §3 confirmed. The direct quote is the standard C. D. N. Costa Penguin Classics translation. Project Gutenberg link confirmed resolves (Basore translation, different translator but same work for reference). Booktopia and Amazon AU links confirmed. Ryan Holiday channel URL confirmed. Salvaged from big-ideas-01."
+  }
+}

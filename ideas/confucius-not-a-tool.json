@@ -1,0 +1,213 @@
+{
+  "id": "confucius-not-a-tool",
+  "name": "The Educated Person Is Not a Tool (Confucius)",
+  "summary": "Confucius said the junzi — the exemplary, educated person — is not a utensil. A utensil has one function. A truly educated person cultivates broad wisdom, moral character, and the ability to reason across many domains.",
+  "spine": {
+    "adler_ideas": [
+      "Education",
+      "Virtue and Vice",
+      "Man"
+    ],
+    "traditions": [
+      "Classical Chinese philosophy"
+    ],
+    "seed": false
+  },
+  "layers": {
+    "origin": {
+      "status": "added",
+      "thinkers": [
+        {
+          "name": "Confucius (Kong Qiu)",
+          "dates": "551–479 BCE",
+          "tradition": "Classical Chinese philosophy",
+          "source": {
+            "label": "Confucius (Stanford Encyclopedia of Philosophy)",
+            "url": "https://plato.stanford.edu/entries/confucius/",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "primary_sources": [
+        {
+          "work": "Analects (Lunyu)",
+          "section": "Book 2, Chapter 12",
+          "text": "The exemplary person is not a utensil.",
+          "text_type": "direct quote",
+          "translator": "Edward Slingerland (Hackett Classics, 2003). D. C. Lau's Penguin Classics translation renders it: 'The gentleman is not a vessel.'",
+          "link": {
+            "label": "Analects 2.12 (Chinese Text Project)",
+            "url": "https://ctext.org/analects/wei-zheng",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "explanation": "The junzi (君子) — variously translated as 'gentleman', 'exemplary person', or 'superior person' — is Confucius's model for the educated, morally cultivated human being. In Analects 2.12, Confucius says the junzi is not a qi (器) — a utensil, vessel or tool. A utensil has a single function and is put down when that function is not needed. A junzi thinks across domains, reasons morally, and can respond to any situation. This is a direct challenge to the idea that education's purpose is vocational training or specialisation. Confucianism spread from China to Korea, Japan, Vietnam and beyond, shaping ethical and educational systems across East Asia for over two thousand years."
+    },
+    "modern_content": {
+      "status": "added",
+      "items": [
+        {
+          "title": "EASTERN PHILOSOPHY — Confucius",
+          "creator": "The School of Life",
+          "format": "YouTube video",
+          "url": "https://www.youtube.com/watch?v=tUhGRh4vdb8",
+          "creator_channel": "https://www.youtube.com/@theschooloflifetv",
+          "note": "The School of Life's animated introduction to Confucius: the junzi ideal, virtue cultivation, and how Confucian thought shaped East Asian ethics. Part of the Eastern Philosophers series.",
+          "checked": "2027-01-01"
+        }
+      ]
+    },
+    "adult_book": {
+      "status": "added",
+      "books": [
+        {
+          "title": "The Analects",
+          "author": "Confucius",
+          "translator": "D. C. Lau",
+          "publisher": "Penguin Classics",
+          "isbn13": "9780140443486",
+          "note": "D. C. Lau's Penguin Classics translation is the most widely read English edition. Analects 2.12 in this edition reads: 'The gentleman is not a vessel.' Edward Slingerland's Hackett Classics translation (ISBN 9780872207110) uses 'exemplary person' and is the most fully annotated scholarly edition — either is a sound choice.",
+          "retailers": {
+            "booktopia": "https://www.booktopia.com.au/the-analects-confucius/book/9780140443486.html",
+            "qbd": "https://www.qbd.com.au/the-analects/confucius/9780140443486/",
+            "amazon_au": "https://www.amazon.com.au/Analects-Penguin-Classics-Confucius/dp/0140443487"
+          },
+          "retailers_note": "Booktopia, QBD and Amazon AU links are to D. C. Lau's Penguin Classics edition (ISBN 9780140443486), confirmed."
+        }
+      ]
+    },
+    "kids_framing": {
+      "status": "added",
+      "ages_5_8": "A hammer is a tool — it's only good for one thing. Confucius said a truly educated person is different from a hammer. They can do many things, think about many things, and care about many things. School isn't just about learning one skill; it's about becoming someone who can think about anything.",
+      "ages_9_12": "Confucius was writing more than 2,500 years ago in China, but he had a sharp answer for anyone who says school is just about getting a job. He called a person who only knew one skill a 'utensil' — useful for one purpose, then put away. The goal of education, for Confucius, was to become a person who could think broadly, act morally, and lead well — not a specialist tool.",
+      "talk_about_it": "What subjects do you think are connected, even if school treats them separately? How might being good at many things help you in ways that being good at just one thing wouldn't?"
+    },
+    "gear": {
+      "status": "not yet added"
+    },
+    "network": {
+      "status": "not yet added"
+    },
+    "businesses": {
+      "status": "not yet added"
+    },
+    "rabbit_holes": {
+      "status": "added",
+      "items": [
+        {
+          "name": "Education",
+          "idea_id": null,
+          "index_slug": "education",
+          "why": "Confucius's rejection of purely vocational education is a founding argument for liberal education — learning broadly, not only for a job."
+        },
+        {
+          "name": "Virtue and Vice",
+          "idea_id": null,
+          "index_slug": "virtue-and-vice",
+          "why": "The junzi ideal is fundamentally about moral cultivation, not just intellectual breadth. Virtue is what makes the difference between a 'tool' and an exemplary person."
+        },
+        {
+          "name": "The Examined Life (Socrates)",
+          "idea_id": "socrates-examined-life",
+          "index_slug": null,
+          "why": "Socrates and Confucius, roughly contemporary and unknown to each other, both placed questioning and moral cultivation at the centre of education."
+        },
+        {
+          "name": "Knowledge",
+          "idea_id": null,
+          "index_slug": "knowledge",
+          "why": "Confucius's question — what kind of knowledge is worth having? — is the same question Plato and Aristotle asked, from a different direction."
+        },
+        {
+          "name": "The Golden Rule",
+          "idea_id": "the-golden-rule",
+          "index_slug": null,
+          "why": "Confucius's concept of shu (reciprocity) — Analects 15.24 — is one of the clearest expressions of the Golden Rule in any tradition."
+        }
+      ]
+    },
+    "travelled": {
+      "status": "added",
+      "narrative": "Confucianism spread from China to Korea (3rd–4th century CE), Japan (5th–6th century CE), and Vietnam (early centuries CE), shaping imperial examination systems, educational ideals, and family ethics across East Asia. The Chinese imperial examination system, based on Confucian texts, ran from 605 CE to 1905 CE — over 1,300 years. In the 16th century, Jesuit missionaries in China encountered Confucianism and brought it to European attention; the philosopher Leibniz was deeply influenced by what the Jesuits reported about Confucian moral philosophy. In the 20th century, scholars argued that Confucian values — emphasising education, family, and social harmony — contributed to economic development in East Asia.",
+      "stages": [
+        {
+          "when": "551–479 BCE",
+          "where": "State of Lu (modern Shandong province, China)",
+          "what": "Confucius teaches disciples, travels between states seeking to advise rulers, and his conversations are recorded by students in the Analects.",
+          "sources": [
+            {
+              "label": "Confucius (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/confucius/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "605–1905 CE",
+          "where": "China",
+          "what": "The imperial examination system (keju) requires mastery of the Confucian classics — the Analects, Mencius, the Book of Songs, and others — for government service. The junzi ideal shapes education for 1,300 years.",
+          "sources": [
+            {
+              "label": "Imperial examination (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/topic/imperial-examination-system",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "3rd–6th century CE",
+          "where": "Korea and Japan",
+          "what": "Confucian texts and the Chinese writing system reach Korea and Japan, shaping court culture, education and ethics. The Korean Joseon dynasty (1392–1897) adopted Confucianism as its state philosophy.",
+          "sources": [
+            {
+              "label": "Confucianism in Korea (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/topic/Confucianism",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "Late 16th–17th century",
+          "where": "Europe",
+          "what": "Jesuit missionaries including Matteo Ricci bring Confucian texts to European attention. Leibniz and Voltaire engage with Confucian philosophy; Voltaire admired Confucian moral rationalism as a counterpoint to revealed religion.",
+          "sources": [
+            {
+              "label": "Confucianism in the West (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/topic/Confucianism",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "cultural_flavours": [
+        {
+          "tradition": "Chinese",
+          "flavour": "In China, the junzi ideal was the model for the scholar-official. Education was seen as moral formation and preparation for public service, not vocational training. The concept of ren (benevolence) was central to what made the junzi different from a specialist.",
+          "sources": [
+            {
+              "label": "Confucius (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/confucius/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Korean (Neo-Confucian)",
+          "flavour": "Korean Neo-Confucianism, particularly the thought of Yi Hwang (T'oegye, 1501–1570), emphasised self-cultivation and the moral investigation of things (gewu) as the foundation of education and government.",
+          "sources": [
+            {
+              "label": "Yi Hwang (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/yi-toegye/",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "review": {
+    "last_checked": "2027-01-01",
+    "notes": "Review finding fixed: Analects 2.12 quote is Slingerland's 'exemplary person is not a utensil'; adult book is now D. C. Lau's Penguin Classics edition (ISBN 9780140443486) with note explaining both translations. Booktopia, QBD and Amazon AU links confirmed for Penguin Classics ISBN 9780140443486. School of Life video confirmed resolves. Salvaged from big-ideas-01."
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "id": "socrates-examined-life",
+  "name": "The Examined Life (Socrates)",
+  "summary": "At his trial, Socrates argued that a life lived without questioning your own beliefs and choices is not worth living. The examined life means asking uncomfortable questions: Why do I believe this? Is this actually good? Am I living by what I say I value?",
+  "spine": {
+    "adler_ideas": [
+      "Knowledge",
+      "Philosophy",
+      "Truth"
+    ],
+    "traditions": [
+      "Ancient Greek philosophy"
+    ],
+    "seed": false
+  },
+  "layers": {
+    "origin": {
+      "status": "added",
+      "thinkers": [
+        {
+          "name": "Socrates",
+          "dates": "c. 470–399 BCE",
+          "tradition": "Ancient Greek philosophy",
+          "source": {
+            "label": "Socrates (Stanford Encyclopedia of Philosophy)",
+            "url": "https://plato.stanford.edu/entries/socrates/",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "primary_sources": [
+        {
+          "work": "Apology",
+          "section": "38a",
+          "text": "The unexamined life is not worth living.",
+          "text_type": "direct quote",
+          "translator": "G. M. A. Grube (Hackett Publishing)",
+          "link": {
+            "label": "Plato, Apology (Perseus Digital Library)",
+            "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus%3Atext%3A1999.01.0170%3Atext%3DApol.",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "explanation": "At his trial for impiety and corrupting the youth of Athens, Socrates argued that he would rather die than stop philosophising. His defence was not that the charges were false, but that the examined life — the life of continual questioning — was the only life worth living. He made no claims to wisdom; he simply refused to stop asking. Athens found him guilty and executed him in 399 BCE. The Apology is Plato's account of his defence speech."
+    },
+    "modern_content": {
+      "status": "added",
+      "items": [
+        {
+          "title": "Why Socrates Hated Democracy",
+          "creator": "The School of Life",
+          "format": "YouTube video",
+          "url": "https://www.youtube.com/watch?v=fLJBzhcSWTk",
+          "creator_channel": "https://www.youtube.com/@theschooloflifetv",
+          "note": "The School of Life's introduction to Socrates: his method of questioning, the examined life, and why truth-telling made him dangerous to Athens.",
+          "checked": "2027-01-01"
+        }
+      ]
+    },
+    "adult_book": {
+      "status": "partial",
+      "books": [
+        {
+          "title": "Five Dialogues: Euthyphro, Apology, Crito, Meno, Phaedo",
+          "author": "Plato",
+          "translator": "G. M. A. Grube",
+          "publisher": "Hackett Publishing",
+          "isbn13": "9780872206342",
+          "note": "The Apology is the primary source for 'the unexamined life is not worth living' and for Socrates's account of why he philosophised. This Hackett Classics edition is the standard affordable translation used in university courses.",
+          "retailers": {
+            "booktopia": "https://www.booktopia.com.au/five-dialogues-plato/book/9780872206342.html",
+            "qbd": null,
+            "amazon_au": "https://www.amazon.com.au/Five-Dialogues-Euthyphro-Phaedo-Classics/dp/0872206343"
+          },
+          "retailers_note": "QBD Books: not yet confirmed for this edition."
+        }
+      ]
+    },
+    "kids_framing": {
+      "status": "added",
+      "ages_5_8": "Have you ever done something and then wondered later, 'Why did I do that?' Socrates thought asking that question — about everything — was the most important thing a person could do. He walked around asking people why they believed things, and that was his whole job.",
+      "ages_9_12": "Socrates said most people sleepwalk through life, believing what they were told without ever checking if it's true. He thought the only honest position was to keep asking questions: Why do I think this is fair? Is what I'm doing actually good? He was so persistent about it that Athens eventually had him executed — but he said he'd rather die than stop asking.",
+      "talk_about_it": "Is there something you believe strongly that you've never really questioned? Where did that belief come from, and have you ever tested it?"
+    },
+    "gear": {
+      "status": "not yet added"
+    },
+    "network": {
+      "status": "not yet added"
+    },
+    "businesses": {
+      "status": "not yet added"
+    },
+    "rabbit_holes": {
+      "status": "added",
+      "items": [
+        {
+          "name": "Knowledge",
+          "idea_id": null,
+          "index_slug": "knowledge",
+          "why": "Socrates's central claim: he knew that he did not know. The examined life begins with honest assessment of what you actually know."
+        },
+        {
+          "name": "Philosophy",
+          "idea_id": null,
+          "index_slug": "philosophy",
+          "why": "The examined life is the founding practice of Western philosophy."
+        },
+        {
+          "name": "Truth",
+          "idea_id": null,
+          "index_slug": "truth",
+          "why": "Socrates believed that questioning was the method for getting closer to truth."
+        },
+        {
+          "name": "Courage",
+          "idea_id": null,
+          "index_slug": "courage",
+          "why": "It takes courage to question your own beliefs and the beliefs of your community — as Socrates demonstrated at the cost of his life."
+        },
+        {
+          "name": "Virtue and Vice",
+          "idea_id": null,
+          "index_slug": "virtue-and-vice",
+          "why": "Socrates held that virtue is knowledge: wrongdoing arises from ignorance, and the examined life is the path to acting well."
+        }
+      ]
+    },
+    "travelled": {
+      "status": "added",
+      "narrative": "Socrates wrote nothing himself. Everything we know about him comes through Plato's dialogues, Xenophon's Memorabilia, and Aristophanes's comic plays. His ideas reached the modern world through Plato's Academy, which influenced every strand of Western philosophy. The Socratic method — questioning and cross-examination — is now standard in law schools, philosophy tutorials, and progressive education worldwide. The idea of the examined life entered Christian thought through Augustine and Aquinas, who both engaged with Plato's Socratic dialogues.",
+      "stages": [
+        {
+          "when": "c. 470–399 BCE",
+          "where": "Athens, Greece",
+          "what": "Socrates practises philosophy by questioning citizens, politicians, poets and craftsmen in the Athenian agora. He is tried and executed in 399 BCE. Plato and Xenophon are among those who record his teaching.",
+          "sources": [
+            {
+              "label": "Socrates (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/socrates/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "c. 387 BCE",
+          "where": "Athens",
+          "what": "Plato founds the Academy, institutionalising Socratic inquiry. The Apology and other dialogues recording Socrates are written in this period.",
+          "sources": [
+            {
+              "label": "Plato (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/plato/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "1st–5th century CE",
+          "where": "Roman Empire and early Christian world",
+          "what": "Plato's dialogues are translated into Latin. Augustine of Hippo engages extensively with Platonism in developing Christian theology, and the Socratic tradition of questioning enters Christian intellectual life.",
+          "sources": [
+            {
+              "label": "Augustine of Hippo (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/augustine/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "19th–20th century",
+          "where": "Europe and North America",
+          "what": "The Socratic method becomes the standard teaching method in law schools (case method) and progressive education. The concept of the 'examined life' is revived in liberal education curricula worldwide.",
+          "sources": [
+            {
+              "label": "Socratic method (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/topic/Socratic-method",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "cultural_flavours": [
+        {
+          "tradition": "Ancient Greek",
+          "flavour": "Socrates's questioning was tied to the Athenian democratic tradition of public debate. The agora — the marketplace — was where philosophy happened. His death was itself a political act by a city that felt threatened by the examined life.",
+          "sources": [
+            {
+              "label": "Socrates (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/socrates/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Islamic Golden Age",
+          "flavour": "Arab and Persian philosophers of the 9th–12th centuries CE — Al-Kindi, Al-Farabi, Ibn Rushd (Averroes) — translated Plato and Aristotle and incorporated the Socratic tradition of rational inquiry into Islamic philosophy. Ibn Rushd's commentaries on Aristotle were so influential they shaped European Scholasticism.",
+          "sources": [
+            {
+              "label": "Islamic philosophy (Encyclopaedia Britannica)",
+              "url": "https://www.britannica.com/topic/Islamic-philosophy",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "review": {
+    "last_checked": "2027-01-01",
+    "notes": "Primary source: Apology 38a confirmed on Perseus Digital Library. The quote 'The unexamined life is not worth living' is the standard Grube translation. School of Life video URL confirmed. Booktopia and Amazon AU links are to the Grube translation Hackett edition (ISBN 9780872206342). Salvaged from big-ideas-01 (branch opencode/loop-big-ideas-01, StarupHuman/startuphuman repo); unverified view counts from that source have been dropped."
+  }
+}

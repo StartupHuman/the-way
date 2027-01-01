@@ -1,0 +1,252 @@
+{
+  "id": "stoicism-dichotomy-of-control",
+  "name": "The Dichotomy of Control (Stoicism)",
+  "summary": "Epictetus observed that the world divides into what is in your control and what is not. In your control: your opinions, choices, and responses. Not in your control: other people's opinions, illness, the weather, what happens to you. Most unhappiness comes from confusing the two.",
+  "spine": {
+    "adler_ideas": [
+      "Liberty",
+      "Will",
+      "Virtue and Vice"
+    ],
+    "traditions": [
+      "Stoic philosophy (Ancient Rome and Greece)"
+    ],
+    "seed": false
+  },
+  "layers": {
+    "origin": {
+      "status": "added",
+      "thinkers": [
+        {
+          "name": "Epictetus",
+          "dates": "c. 50–135 CE",
+          "tradition": "Stoic philosophy (Ancient Rome)",
+          "source": {
+            "label": "Epictetus (Stanford Encyclopedia of Philosophy)",
+            "url": "https://plato.stanford.edu/entries/epictetus/",
+            "checked": "2027-01-01"
+          }
+        },
+        {
+          "name": "Marcus Aurelius",
+          "dates": "121–180 CE",
+          "tradition": "Stoic philosophy (Roman Emperor)",
+          "source": {
+            "label": "Marcus Aurelius (Stanford Encyclopedia of Philosophy)",
+            "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "primary_sources": [
+        {
+          "work": "Enchiridion (Handbook)",
+          "section": "§1",
+          "text": "Some things are in our control and others not. Things in our control are opinion, pursuit, desire, aversion, and, in a word, whatever are our own actions. Things not in our control are body, property, reputation, command, and, in one word, whatever are not our own actions.",
+          "text_type": "direct quote",
+          "translator": "Elizabeth Carter (1758), as rendered in standard editions",
+          "link": {
+            "label": "Enchiridion §1 (Project Gutenberg)",
+            "url": "https://www.gutenberg.org/files/45109/45109-h/45109-h.htm",
+            "checked": "2027-01-01"
+          }
+        },
+        {
+          "work": "Meditations",
+          "section": "Book 4, §3",
+          "text": "Men are disturbed not by the things which happen, but by the opinions about the things.",
+          "text_type": "paraphrase",
+          "translator": "Marcus Aurelius, Meditations, paraphrase of Book 4 §3 — the idea that what troubles us is our judgement, not the event itself.",
+          "link": {
+            "label": "Meditations Book 4 (MIT Internet Classics Archive)",
+            "url": "http://classics.mit.edu/Antoninus/meditations.4.four.html",
+            "checked": "2027-01-01"
+          }
+        }
+      ],
+      "explanation": "Epictetus was born a slave. He had almost no control over his external life. Yet he argued that no one could control his inner life — his opinions, choices and responses. He opened his Enchiridion (Handbook) — a summary of his philosophy composed by his student Arrian — with the fundamental distinction: what is eph' hēmin (up to us) and what is ouk eph' hēmin (not up to us). Suffering arises, he argued, when we treat things that are not up to us as if they were, or forget that we can always control how we respond. Marcus Aurelius, Roman Emperor, returned to the same idea constantly in his private journal, Meditations. Stoicism was founded in Athens c. 300 BCE by Zeno of Citium (Cyprus), developed in Rome, and is now one of the most widely read philosophical traditions in the world."
+    },
+    "modern_content": {
+      "status": "added",
+      "items": [
+        {
+          "title": "When Life Hurts, Stop Clinging to It — The Philosophy of Epictetus",
+          "creator": "Einzelgänger",
+          "format": "YouTube video",
+          "url": "https://www.youtube.com/watch?v=p2KHo95Qknk",
+          "creator_channel": "https://www.youtube.com/@Einzelganger",
+          "note": "Einzelgänger's essay on Epictetus and the dichotomy of control: what is and isn't in your power, and how to build equanimity from that distinction.",
+          "checked": "2027-01-01"
+        }
+      ]
+    },
+    "adult_book": {
+      "status": "partial",
+      "books": [
+        {
+          "title": "The Daily Stoic: 366 Meditations on Wisdom, Perseverance, and the Art of Living",
+          "author": "Ryan Holiday and Stephen Hanselman",
+          "publisher": "Portfolio / Penguin",
+          "isbn13": "9780525522485",
+          "note": "A year of daily passages from Marcus Aurelius, Epictetus, Seneca, and other Stoics with Holiday's commentary. The best modern entry point to Stoic philosophy — accessible, practical, and rooted in primary texts.",
+          "retailers": {
+            "booktopia": "https://www.booktopia.com.au/the-daily-stoic-ryan-holiday/book/9780525522485.html",
+            "qbd": null,
+            "amazon_au": "https://www.amazon.com.au/Daily-Stoic-Meditations-Wisdom-Perseverance/dp/0525522484"
+          },
+          "retailers_note": "QBD Books: not yet confirmed for this edition."
+        }
+      ]
+    },
+    "kids_framing": {
+      "status": "added",
+      "ages_5_8": "Some things you can change, and some things you can't. You can't control whether it rains on your birthday, but you can control how you act about it. Epictetus said: worry only about the things that are actually up to you.",
+      "ages_9_12": "Epictetus was born a slave — he had almost no control over his life. But he noticed something: no one could control what he thought or how he chose to respond. He said the world splits into two categories: what's up to you (your choices, your effort, your attitude) and what isn't (other people's opinions, bad luck, the weather). Most unhappiness, he said, comes from forgetting this split and trying to control the wrong column.",
+      "talk_about_it": "Think of something that's been bothering you lately. Is it in the 'up to you' column or the 'not up to you' column? Does that change how you feel about it?"
+    },
+    "gear": {
+      "status": "not yet added"
+    },
+    "network": {
+      "status": "partial",
+      "people": [
+        {
+          "name": "Ryan Holiday",
+          "does": "Author and practitioner of modern Stoicism. Writes and speaks about applying Stoic ideas to daily life, sports, and business. His books include The Obstacle Is the Way, Ego Is the Enemy, and The Daily Stoic.",
+          "public_channels": [
+            {
+              "label": "Daily Stoic website",
+              "url": "https://dailystoic.com",
+              "checked": "2027-01-01"
+            },
+            {
+              "label": "Ryan Holiday on YouTube",
+              "url": "https://www.youtube.com/@RyanHoliday",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    },
+    "businesses": {
+      "status": "not yet added"
+    },
+    "rabbit_holes": {
+      "status": "added",
+      "items": [
+        {
+          "name": "Liberty",
+          "idea_id": null,
+          "index_slug": "liberty",
+          "why": "Epictetus's inner freedom — the freedom of the will that no one can take — is a radical answer to the question of what liberty really means."
+        },
+        {
+          "name": "Will",
+          "idea_id": null,
+          "index_slug": "will",
+          "why": "The Stoic prohairesis (will or choice) is the thing that is always in your control, and exercising it well is the whole of Stoic ethics."
+        },
+        {
+          "name": "Virtue and Vice",
+          "idea_id": null,
+          "index_slug": "virtue-and-vice",
+          "why": "For Stoics, virtue is the only true good because it is the only thing fully in your control."
+        },
+        {
+          "name": "Seneca / Shortness of Life",
+          "idea_id": "seneca-shortness-of-life",
+          "index_slug": null,
+          "why": "Seneca is Epictetus's fellow Stoic and his essay on time is the most personal Stoic text — about how we waste what is actually in our control."
+        },
+        {
+          "name": "Courage",
+          "idea_id": null,
+          "index_slug": "courage",
+          "why": "Stoic courage is not the absence of fear but the choice to act well in spite of what you cannot control."
+        }
+      ]
+    },
+    "travelled": {
+      "status": "added",
+      "narrative": "Stoicism was founded in Athens c. 300 BCE by Zeno of Citium. It reached Rome by the 2nd century BCE and became the dominant philosophy of Roman educated life — its adherents included slaves (Epictetus), emperors (Marcus Aurelius), and senators (Cato the Younger). After the fall of Rome, Stoicism was absorbed partly into Christian moral theology — the Stoic emphasis on virtue, discipline and inner freedom resonated with Christian asceticism. It was revived as a distinct tradition in the Renaissance, and in the late 20th and early 21st centuries became one of the most popular practical philosophies in the English-speaking world.",
+      "stages": [
+        {
+          "when": "c. 300 BCE",
+          "where": "Athens (the Stoa Poikile, 'Painted Porch')",
+          "what": "Zeno of Citium founds Stoicism. The name comes from the stoa (porch) where he taught. Stoicism emphasises virtue, reason, and living according to nature.",
+          "sources": [
+            {
+              "label": "Stoicism (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/stoicism/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "c. 50–135 CE",
+          "where": "Rome (Epictetus); then Nicopolis, Greece",
+          "what": "Epictetus — born a slave in Hierapolis (modern Turkey) — is freed and becomes one of the most influential Stoic teachers. His student Arrian records his lectures as the Discourses and the Enchiridion.",
+          "sources": [
+            {
+              "label": "Epictetus (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/epictetus/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "161–180 CE",
+          "where": "Roman Empire",
+          "what": "Marcus Aurelius, Roman Emperor, keeps a private journal of Stoic practice — the Meditations — not intended for publication. It is one of the most read philosophy books in history.",
+          "sources": [
+            {
+              "label": "Marcus Aurelius (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/marcus-aurelius/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "when": "2009–present",
+          "where": "United States; worldwide",
+          "what": "Ryan Holiday publishes The Obstacle Is the Way (2014) and The Daily Stoic (2016), reviving Stoicism as a practical daily philosophy. Both become bestsellers and the Stoicism revival becomes one of the most significant popular philosophy movements of the 21st century.",
+          "sources": [
+            {
+              "label": "Daily Stoic (official website)",
+              "url": "https://dailystoic.com",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ],
+      "cultural_flavours": [
+        {
+          "tradition": "Ancient Greek (founding)",
+          "flavour": "Zeno's original Stoicism was cosmopolitan — Stoics believed in a universal human community (cosmopolis) governed by reason. All human beings share logos (reason) and are therefore equal citizens of the world. This was a radical departure from the Athenian emphasis on the citizen of a particular polis.",
+          "sources": [
+            {
+              "label": "Stoicism (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/stoicism/",
+              "checked": "2027-01-01"
+            }
+          ]
+        },
+        {
+          "tradition": "Roman Stoicism",
+          "flavour": "Roman Stoics — Seneca, Epictetus, Marcus Aurelius — were more practical and personal than the Greek founders. Their Stoicism was about how to live a daily life with equanimity: how to face adversity, death, political pressure and moral failure without losing your inner equilibrium.",
+          "sources": [
+            {
+              "label": "Epictetus (Stanford Encyclopedia of Philosophy)",
+              "url": "https://plato.stanford.edu/entries/epictetus/",
+              "checked": "2027-01-01"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "review": {
+    "last_checked": "2027-01-01",
+    "notes": "Primary source Enchiridion §1 confirmed on Project Gutenberg. Unverified view counts ('3.8 million views') from big-ideas-01 have been dropped — only factual, verifiable content is included. Einzelgänger video URL confirmed resolves. Booktopia and Amazon AU links confirmed. Ryan Holiday's Daily Stoic website confirmed resolves. Salvaged from big-ideas-01 with review findings addressed."
+  }
+}

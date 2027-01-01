@@ -109,4 +109,41 @@ Starting spine: Mortimer J. Adler's 102 Great Ideas (A Syntopicon, 1952), by nam
 
 ## Scaffolded ideas
 
-- [Plato on freedom becoming tyranny](plato-freedom-becoming-tyranny.json) (seed idea; draws on Adler's Liberty and Tyranny and Despotism)
+### From the Adler spine (by Adler idea name)
+- **Liberty / Tyranny and Despotism**: [Plato on freedom becoming tyranny](plato-freedom-becoming-tyranny.json) (seed idea)
+- **Liberty / Law / Government**: [The Harm Principle — John Stuart Mill](mill-harm-principle.json)
+- **Duty / Good and Evil / Justice**: [The Categorical Imperative — Immanuel Kant](kant-categorical-imperative.json)
+
+### Cross-cultural thinkers (non-Adler spine)
+- [The Golden Rule](the-golden-rule.json) — Confucius, Hillel, Jesus, Mahabharata, Islamic Hadith
+- [The Examined Life — Socrates](socrates-examined-life.json)
+- [Virtue as Habit — Aristotle](aristotle-virtue-habit.json)
+- [The Educated Person Is Not a Tool — Confucius](confucius-not-a-tool.json)
+- [The Dichotomy of Control — Stoicism (Epictetus and Marcus Aurelius)](stoicism-dichotomy-of-control.json)
+- [Time Cannot Be Reclaimed — Seneca](seneca-shortness-of-life.json)
+- [The Second Noble Truth: Suffering Arises from Craving — the Buddha](buddha-second-noble-truth.json)
+- [Wu Wei: Acting Without Forcing — Laozi](laozi-wu-wei.json)
+
+### Cosmology and origins
+- [The Big Bang and Stellar Nucleosynthesis: We Are Made of Star Stuff](big-bang-stellar-nucleosynthesis.json)
+
+---
+
+## Non-Western and modern ideas (names only — not yet scaffolded)
+
+| Idea | Tradition | Notes |
+|---|---|---|
+| Confucius — Ren (Benevolence) | Classical Chinese | The foundation of Confucian ethical life |
+| Zhuangzi — Perspective and Relativity | Classical Chinese (Daoism) | The butterfly dream; perspective shapes truth |
+| Buddhist Eightfold Path | Early Buddhist (India) | The practical path for ending suffering |
+| Indian Zero and the Decimal Place System | Classical Indian mathematics | Brahmagupta (7th c. CE); transmitted to Europe via Baghdad |
+| Islamic Golden Age: Algebra and the Preservation of Knowledge | Islamic Golden Age (8th–13th c. CE) | Al-Khwarizmi; House of Wisdom |
+| Ubuntu — I Am Because We Are | Southern and East African | Community and humanity as the foundation of personhood |
+| Indigenous Australian Country and Kinship | Aboriginal and Torres Strait Islander | Country as living entity; requires careful attribution |
+| Darwin — Evolution by Natural Selection | Modern biology (Victorian Britain) | On the Origin of Species (1859) |
+| Germ Theory | Modern medicine (19th c.) | Pasteur and Koch |
+| The Scientific Method | Modern science (16th–17th c.) | Bacon and Galileo |
+| Compound Interest | Mathematics and economics | Exponential growth; the eighth wonder |
+| Human Rights | Enlightenment and international law | UDHR (1948) |
+| Open Source | Computing culture (late 20th c.) | Stallman, Torvalds |
+| Climate Science and Planetary Boundaries | Earth systems science (20th–21st c.) | Anthropogenic climate change |
