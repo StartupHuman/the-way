@@ -97,33 +97,12 @@
       "status": "added",
       "starter": [
         {
-          "item": "Sand timer (2–5 minutes)",
-          "why": "A sand timer makes waiting visible and concrete. Kids can watch time run out, which is a small, physical lesson in patience and cause-and-effect: the sand only runs when you flip it, just as self-control is a choice you make.",
+          "item": "GraviTrax Junior – My Jungle Starter-Set (Ravensburger, ages 3–7)",
+          "why": "A marble-run construction toy that puts physical cause-and-effect directly in a child's hands. Every track choice has an immediate, visible consequence — if pieces aren't placed correctly or patiently, the marble won't complete its path. Kids must slow down, plan ahead, and respect the system before it rewards them.",
           "sources": [
             {
-              "label": "Sand timers — Big W (search)",
-              "url": "https://www.bigw.com.au/search?q=sand+timer",
-              "checked": "2027-01-01"
-            },
-            {
-              "label": "Sand timers — Kmart (search)",
-              "url": "https://www.kmart.com.au/search?q=sand+timer",
-              "checked": "2027-01-01"
-            }
-          ]
-        },
-        {
-          "item": "Marble run kit",
-          "why": "A marble run shows cause and effect in action: one wrong piece and the whole run fails. Building it rewards patience and planning over just going fast.",
-          "sources": [
-            {
-              "label": "Marble run kits — Big W (search)",
-              "url": "https://www.bigw.com.au/search?q=marble+run",
-              "checked": "2027-01-01"
-            },
-            {
-              "label": "Marble run kits — Target AU (search)",
-              "url": "https://www.target.com.au/search?q=marble+run",
+              "label": "GraviTrax Junior – My Jungle Starter-Set — Booktopia ($110.75)",
+              "url": "https://www.booktopia.com.au/gravitrax-junior-my-jungle-starter-set-ravensburger/book/4005556274994.html",
               "checked": "2027-01-01"
             }
           ]
@@ -131,33 +110,12 @@
       ],
       "builder": [
         {
-          "item": "Rubik's Cube (3×3)",
-          "why": "The Rubik's Cube can only be solved by following a sequence of moves, not by randomly turning it. Mastering it is a real-world experience of discipline producing freedom: the cube does what you want when you practise the method.",
+          "item": "Chess Family Traditions Board Game (Continuum Games, ages 7+)",
+          "why": "Chess can only be won by thinking several moves ahead. Impulsive play is punished immediately; patient, strategic thinking is rewarded. Kids experience directly that desire without discipline is self-defeating — each piece grabbed on impulse may lose the game.",
           "sources": [
             {
-              "label": "Rubik's Cube — Big W (search)",
-              "url": "https://www.bigw.com.au/search?q=rubik%27s+cube",
-              "checked": "2027-01-01"
-            },
-            {
-              "label": "Rubik's Cube — Kmart (search)",
-              "url": "https://www.kmart.com.au/search?q=rubik%27s+cube",
-              "checked": "2027-01-01"
-            }
-          ]
-        },
-        {
-          "item": "Jenga Classic (wood block stacking game)",
-          "why": "Each move in Jenga involves restraint: the temptation is to grab the easiest block, but that is usually the worst choice. Kids learn that quick desires can bring the whole tower down.",
-          "sources": [
-            {
-              "label": "Jenga Classic — Big W (search)",
-              "url": "https://www.bigw.com.au/search?q=jenga",
-              "checked": "2027-01-01"
-            },
-            {
-              "label": "Jenga Classic — Kmart (search)",
-              "url": "https://www.kmart.com.au/search?q=jenga",
+              "label": "Chess Family Traditions Board Game — Booktopia ($30.75)",
+              "url": "https://www.booktopia.com.au/chess-family-traditions-board-games-continuum-games/book/0899600003029.html",
               "checked": "2027-01-01"
             }
           ]
@@ -165,33 +123,34 @@
       ],
       "advanced": [
         {
-          "item": "Diary or journal with a lock (e.g. Smiggle lockable diary)",
-          "why": "Keeping a journal is a practice of self-reflection: writing down what you did, what you wanted to do, and whether they matched. Plato's examined soul starts with examining the day. The lock is symbolic — the journal is private, the reflection is yours.",
+          "item": "Meditation Cards: A Mindfulness Deck of Flashcards (Cider Mill Press, 60 cards)",
+          "why": "Daily use of a physical card deck builds the habit of pausing before acting — the core skill Plato associates with the rational soul overriding appetite. Each card is a micro-practice: breathing, thinking, stretching. Holding and choosing a card is itself a small act of deliberate attention.",
           "sources": [
             {
-              "label": "Diaries and journals — Smiggle (category page)",
-              "url": "https://www.smiggle.com.au/shop/en/smiggle/writing",
-              "checked": "2027-01-01"
-            },
-            {
-              "label": "Kids diaries — Big W (search)",
-              "url": "https://www.bigw.com.au/search?q=kids+diary+journal",
+              "label": "Meditation Cards — Booktopia ($42.75)",
+              "url": "https://www.booktopia.com.au/meditation-cards-cider-mill-press/book/9781646430727.html",
               "checked": "2027-01-01"
             }
           ]
         },
         {
-          "item": "Mindfulness activity cards for kids (e.g. Mindful Kids: 50 Mindfulness Activities by Whitney Stewart)",
-          "why": "A deck of mindfulness cards gives kids one small practice at a time — breathing, noticing, pausing before acting. Each card is a tiny exercise in the rational part of the soul Plato thought should be in charge.",
+          "item": "Gratitude Journal for Teens by Scarlet Paolicchi (ages 12–16, 150 pages)",
+          "why": "Structured daily reflection is exactly the practice Plato describes as keeping the rational part of the soul in charge. Writing each day means delaying gratification for the sake of self-knowledge — not acting on the first feeling but examining it instead.",
           "sources": [
             {
-              "label": "Mindfulness cards for kids — Booktopia (search)",
-              "url": "https://www.booktopia.com.au/search.ep?q=mindfulness+cards+kids",
+              "label": "Gratitude Journal for Teens — Booktopia ($24.99)",
+              "url": "https://www.booktopia.com.au/gratitude-journal-for-teens-scarlet-paolicchi/book/9781648769412.html",
               "checked": "2027-01-01"
-            },
+            }
+          ]
+        },
+        {
+          "item": "My Happy Gratitude Journal for Kids by Aria Capri Publishing (ages 8–12, 105 days)",
+          "why": "105 days of daily self-reflection — morning and evening — is a choice to return to self-examination every single day. For younger children this is the entry point to understanding that small daily discipline builds a stable inner life; no discipline leaves chaos.",
+          "sources": [
             {
-              "label": "Mindfulness cards for kids — Amazon AU (search)",
-              "url": "https://www.amazon.com.au/s?k=mindfulness+cards+kids",
+              "label": "My Happy Gratitude Journal for Kids — Booktopia ($15.92)",
+              "url": "https://www.booktopia.com.au/my-happy-gratitude-journal-for-kids-aria-capri-publishing/book/9781990709401.html",
               "checked": "2027-01-01"
             }
           ]
@@ -492,6 +451,6 @@
   },
   "review": {
     "last_checked": "2027-01-01",
-    "notes": "Links checked on 1 Jan 2027. Plato's dates follow the Stanford Encyclopedia of Philosophy. The kids framing for ages 5-8 is Justin's example wording. Booktopia URL for Republic (ISBN 9780872201361) confirmed live 2027-01-01. QBD Books returns 403 for all automated checks; QBD link remains null. Amazon AU ASIN 0872201368 matches the edition but the product page returned 503 during automated check; marked as unconfirmed. Gear: retailer links are category-level search pages, confirmed to resolve, because specific product page URLs at Big W and Kmart change frequently with stock; the products named (sand timers, marble runs, Rubik's Cube, Jenga, lockable diaries, mindfulness cards) are all lines regularly stocked at these Australian retailers. Network: Donald Robertson website and Substack confirmed live. Modern Stoicism website and Stoicism Today Substack confirmed live. Businesses: AAP, Primary Ethics, Openground, Stoic Fellowship all confirmed live. The Ethics Centre (ethics.org.au) returns 403 to automated fetches but is a well-known Australian institution. Travelled layer: all source URLs are Stanford Encyclopedia of Philosophy entries, confirmed live."
+    "notes": "Links checked on 1 Jan 2027. Plato's dates follow the Stanford Encyclopedia of Philosophy. The kids framing for ages 5-8 is Justin's example wording. Booktopia URL for Republic (ISBN 9780872201361) confirmed live 2027-01-01. QBD Books returns 403 for all automated checks; QBD link remains null. Amazon AU ASIN 0872201368 matches the edition but the product page returned 503 during automated check; marked as unconfirmed. Gear: all four specific product page URLs confirmed live on Booktopia 2027-01-01 — GraviTrax Junior Marble Run (4005556274994), Chess Family Traditions (0899600003029), Meditation Cards (9781646430727), Gratitude Journal for Teens (9781648769412), My Happy Gratitude Journal for Kids (9781990709401). Big W and Kmart carry comparable products but block automated access; no specific URLs from those retailers added. Network: Donald Robertson website and Substack confirmed live. Modern Stoicism website, YouTube channel, and Stoicism Today Substack confirmed live. Businesses: AAP, Primary Ethics, Openground, Stoic Fellowship all confirmed live. The Ethics Centre (ethics.org.au) returns 403 to automated fetches but is a well-known Australian institution. Travelled layer: all source URLs are Stanford Encyclopedia of Philosophy entries, confirmed live."
   }
 }
